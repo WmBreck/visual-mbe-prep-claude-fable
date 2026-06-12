@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 124" role="img" aria-labelledby="title desc">
+  <title id="title">CLR column logo</title>
+  <desc id="desc">A classical stone column with vertically stacked C L R letters.</desc>
+  <defs>
+    <linearGradient id="stone" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#d7d2c8"/>
+      <stop offset="0.26" stop-color="#f3f0e8"/>
+      <stop offset="0.58" stop-color="#e6e1d8"/>
+      <stop offset="1" stop-color="#c8c1b6"/>
+    </linearGradient>
+    <linearGradient id="capital" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f5f2ea"/>
+      <stop offset="1" stop-color="#d2ccc2"/>
+    </linearGradient>
+    <filter id="softShadow" x="-18%" y="-12%" width="136%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-color="#1a1814" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <path d="M26 21h36l5 9H21l5-9Z" fill="url(#capital)" stroke="#b7afa4" stroke-width="1"/>
+    <rect x="17" y="30" width="54" height="8" rx="1.8" fill="#d8d2c8" stroke="#b8b0a5" stroke-width="1"/>
+    <rect x="25" y="38" width="38" height="54" fill="url(#stone)" stroke="#b8b0a5" stroke-width="1"/>
+    <path d="M32 39v52M44 39v52M56 39v52" stroke="#c8c1b6" stroke-width="1.4" opacity="0.7"/>
+    <path d="M36 39v52M50 39v52" stroke="#faf8f1" stroke-width="1" opacity="0.55"/>
+    <rect x="20" y="92" width="48" height="8" rx="1.7" fill="#d8d2c8" stroke="#b8b0a5" stroke-width="1"/>
+    <path d="M24 100h40l6 10H18l6-10Z" fill="url(#capital)" stroke="#b7afa4" stroke-width="1"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="18" text-anchor="middle">
+    <text x="44" y="56" fill="#177b75">C</text>
+    <text x="44" y="72" fill="#2563c8">L</text>
+    <text x="44" y="88" fill="#177b75">R</text>
+  </g>
+</svg>
