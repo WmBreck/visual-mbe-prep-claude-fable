@@ -1,0 +1,41 @@
+{
+  "rule_id": "CP-001",
+  "subject": "Civil Procedure",
+  "short_name": "Complete Diversity",
+  "rule_text": "Complete diversity requires that no plaintiff be a citizen of the same state as any defendant, and diversity is measured at the time the complaint is filed.",
+  "citations": ["28 U.S.C. § 1332(a)"],
+  "authority_label": "",
+  "citation_urls": ["https://www.law.cornell.edu/uscode/text/28/1332"],
+  "issue_spotting": [
+    "A federal suit between citizens of different states with no federal question raised",
+    "A party moves, dies, or is substituted after the complaint is filed",
+    "An LLC or partnership appears with members whose citizenship is buried in the facts",
+    "The question asks WHEN diversity is determined"
+  ],
+  "analysis_steps": [
+    "Determine each party's citizenship: individuals = domicile; corporations = state of incorporation AND principal place of business; LLCs/partnerships = citizenship of every member",
+    "Compare every plaintiff against every defendant for any shared state",
+    "Apply the test as of the filing date only — later changes are irrelevant",
+    "Confirm the amount in controversy exceeds $75,000 (separate requirement, often paired)"
+  ],
+  "exam_traps": [
+    "\"A defendant moved to the plaintiff's state after filing, destroying diversity\" — wrong: diversity is fixed at filing",
+    "\"The LLC is a citizen of its state of organization\" — wrong: an LLC takes the citizenship of every member, and the NCBE hides one member in-state",
+    "\"The party resides in State A, so they're a citizen of State A\" — wrong: citizenship means domicile (residence + intent to remain), not mere residence"
+  ],
+  "distinctions": [
+    "vs. minimal diversity (CP-003): interpleader and CAFA need only ONE diverse pair; § 1332(a) needs complete diversity",
+    "vs. corporate citizenship (CP-115): corporations get exactly two citizenships; unincorporated entities get every member's"
+  ],
+  "wrong_answer_patterns": [
+    "Answers that re-test diversity at trial, judgment, or removal-to-remand events",
+    "Answers treating LLCs like corporations",
+    "Answers equating residence with citizenship"
+  ],
+  "memory_hook": "Freeze the frame at filing.",
+  "example": "Ana (domiciled in Ohio) sues Beta LLC in federal court for $200,000. Beta's three members live in Kentucky, Indiana — and one recently moved his home and family permanently to Ohio. No complete diversity: the Ohio member makes Beta an Ohio citizen, matching Ana.",
+  "visual_hook": "Photographer shouting 'Freeze!' snapping the parties at the courthouse door, their state labels locked mid-air",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: a photographer with an old flash camera shouts 'freeze' (mouth open, hand raised — no rendered text) at a small crowd on courthouse steps; each figure is frozen mid-step with a luggage tag shaped like a U.S. state hanging from their wrist; a wall clock above the courthouse door is stopped. Single clear focal action, clean composition, no real people, no readable text anywhere.",
+  "editorial_status": "draft",
+  "review_notes": "Sample authored in pass 2 to demonstrate target quality. Unverified until William's review."
+}

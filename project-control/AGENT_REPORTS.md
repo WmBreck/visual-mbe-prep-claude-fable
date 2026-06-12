@@ -366,3 +366,41 @@ None.
 
 ### Recommended Next Step
 Review the new `project-control/` structure and decide whether it should become the canonical project-control location before merging.
+
+## Agent Report — 2026-06-12 — Pass 2: MVP Architecture, Pipeline, Bounded Tutor
+
+### Agent
+Claude (claude.ai, lead-architect pass per Breck's pass-2 brief)
+
+### Branch
+`work/mvp-pass-2` (sandbox repo `visual-mbe-prep-claude-fable`; production untouched)
+
+### Question Zero answer
+One subject (CivPro, the 40 live Supabase rules) complete and in the hands of 10–25 real July 2026 applicants. The July MBE (~Jul 28–29) is 46 days out — the 30-day plan is built backward from that. Full reasoning: `MVP-30-DAY.md`.
+
+### Work completed
+- **Roadmaps**: `MVP-30-DAY.md`, `MVP-60-DAY.md`, `MVP-LONG-TERM.md` — each with prerequisites, dependencies, risks, bottlenecks, deferrals.
+- **Simplification review**: `SIMPLIFICATION-REVIEW.md` — 8 findings. Headline: the 3,029-row master list is a taxonomy, not a completion target (0.07% enriched); two-product split and process layer are the real drag; quiz-mode in `_worker.js` is an open API proxy and should be removed.
+- **Content pipeline** (`pipeline/`): documented 5-stage pipeline (PIPELINE.md); `schema.py` (canonical EnrichedRule + citation whitelist regexes); `validate.py` (zero-error gate, runs offline); `enrich.py` (batch drafter, mock + API modes, no secrets required); three fully authored sample rules (`pipeline/samples/`: CP-001, CP-097, EV-002) that pass validation and demonstrate target quality incl. visual hooks and image prompts. Smoke-tested end-to-end in mock mode.
+- **Bounded tutor** (`tutor/`): architecture doc mapping each required property (grounded / citation-aware / verification-aware / Socratic / recognition-focused / non-hallucinatory) to an enforcing mechanism; `system_prompt.py` (versioned), `grounding.py` (context builder + BM25-lite retriever for v3), `validator.py` (post-response defense), `eval/` harness with 8 cases across hallucination/scope/grounding/Socratic/verification/injection categories — **8/8 passing in mock mode**; `worker-proposed.js` drop-in handler (server-side context from rule_id, quiz-mode removed, response validation, exchange logging).
+- **Visual system**: `visuals/SPEC.md` — coded-image methodology (flip test, trigger/mechanic/trap-echo layers, house style, prompt template, generation workflow, quality rubric).
+- **Repo hygiene** (quarantine, no deletion): `content/civilprocedure/` templates and 109 civpro stubs → `content/_archive/`; reference PDF/RTF/demo/codex-sync files → `docs/reference/`.
+
+### Data hygiene findings
+- Master-list ID prefixes are CP/EV/CN/T/K/CRIM/CRP/RP (not the assumed CT/TT/CL/CR); 155 rows have malformed Umbrella IDs (e.g. `CP-022_ Venue: General Rule`, `EV-016A-1` variants); 3 rows have prose in the Rule Type column. Schema regexes aligned to reality; cleanup is a 30-minute scripted task left for a future pass.
+
+### Tests / checks
+- `python3 -m pipeline.validate pipeline/samples` → 0 errors
+- `python3 -m pipeline.enrich --subject Torts --limit 3` (mock) → drafts produced, validator caught the real T- vs TT- prefix mismatch (fixed)
+- `python3 -m tutor.eval.run_eval` → 8/8 PASS (mock mode)
+
+### Known limits of this pass
+- This environment has no GitHub push credentials; work is committed locally on `work/mvp-pass-2` and delivered as a bundle/patch for Breck to push. No PR could be opened from here.
+- Live-mode eval (`--live`) and API drafting (`--api`) await an ANTHROPIC_API_KEY run by Breck or a credentialed agent.
+- The Stage-5 Supabase upsert script is deliberately unbuilt (sandbox must not touch production data).
+
+### Recommended next steps (ordered)
+1. Breck reads MVP-30-DAY.md and accepts/edits the Question Zero framing — everything else hangs on it.
+2. Begin the week-1 CivPro review using the 5-point checklist (pipeline/PIPELINE.md, Stage 4).
+3. A credentialed agent runs `pipeline/enrich.py --api` for the 32 missing CivPro image prompts + gap fields, then `tutor/eval/run_eval.py --live` to validate the tutor prompt against the real model.
+4. Adopt `tutor/worker-proposed.js` via branch → PR → Cloudflare preview.

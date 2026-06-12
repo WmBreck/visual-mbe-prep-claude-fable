@@ -1,0 +1,40 @@
+{
+  "rule_id": "EV-002",
+  "subject": "Evidence",
+  "short_name": "Rule 403 Balancing",
+  "rule_text": "A court may exclude relevant evidence if its probative value is substantially outweighed by a danger of unfair prejudice, confusing the issues, misleading the jury, undue delay, wasting time, or needlessly presenting cumulative evidence.",
+  "citations": ["FRE 403"],
+  "authority_label": "",
+  "citation_urls": ["https://www.law.cornell.edu/rules/fre/rule_403"],
+  "issue_spotting": [
+    "Gruesome photos, prior bad acts, or emotionally charged evidence offered for a legitimate purpose",
+    "An answer choice says evidence 'must' be excluded as prejudicial",
+    "Evidence that is repetitive or risks a mini-trial on a side issue"
+  ],
+  "analysis_steps": [
+    "Confirm the evidence is relevant under FRE 401 first",
+    "Identify the probative value for the purpose offered",
+    "Identify the specific 403 danger (unfair prejudice, confusion, delay, cumulativeness)",
+    "Exclude only if the danger SUBSTANTIALLY outweighs probative value — a thumb on the scale toward admission"
+  ],
+  "exam_traps": [
+    "\"The evidence is prejudicial, so it's excluded\" — wrong: all good evidence prejudices someone; only UNFAIR prejudice that SUBSTANTIALLY outweighs probative value justifies exclusion",
+    "\"403 requires exclusion\" — wrong: 403 is discretionary ('may exclude')",
+    "Skipping 403 when a specific rule (e.g., FRE 404) already resolves the question — the NCBE rewards the specific rule first"
+  ],
+  "distinctions": [
+    "vs. FRE 401 relevance (EV-001): 401 is a low bar IN; 403 is a high bar OUT",
+    "vs. FRE 404 character bans: categorical rules, no balancing — reach for them before 403"
+  ],
+  "wrong_answer_patterns": [
+    "Choosing exclusion because evidence is merely 'prejudicial'",
+    "Treating the balance as a tie-goes-to-exclusion test",
+    "Calling 403 mandatory"
+  ],
+  "memory_hook": "Tilted scale: admission wins ties.",
+  "example": "In an arson murder trial, the prosecution offers photos of the burned room to prove origin of the fire. Defense objects as inflammatory. Admissible: the photos are probative of how the fire started, and their emotional impact does not substantially outweigh that value.",
+  "visual_hook": "An old balance scale welded slightly tilted toward an 'admit' pan, a judge resting a thumb on that side",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: a large brass balance scale whose beam is visibly welded at a tilt favoring one pan stacked with neat document folders; the opposite pan holds a snarling theatrical mask and a tangle of clock gears, sitting higher; a robed judge calmly rests one thumb on the favored side. No readable text, no real people, single focal action, editorial-cartoon clarity.",
+  "editorial_status": "draft",
+  "review_notes": "Sample authored in pass 2 to demonstrate target quality. Unverified until William's review."
+}

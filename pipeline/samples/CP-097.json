@@ -1,0 +1,40 @@
+{
+  "rule_id": "CP-097",
+  "subject": "Civil Procedure",
+  "short_name": "One-Year Removal Limit",
+  "rule_text": "A case may not be removed on the basis of diversity jurisdiction more than one year after commencement of the action, unless the plaintiff acted in bad faith to prevent removal.",
+  "citations": ["28 U.S.C. § 1446(c)"],
+  "authority_label": "",
+  "citation_urls": ["https://www.law.cornell.edu/uscode/text/28/1446"],
+  "issue_spotting": [
+    "A non-diverse defendant is dismissed or settles, making the case removable long after filing",
+    "Defendant removes 13+ months after the state-court complaint was filed",
+    "Facts hint the plaintiff joined a sham defendant or manipulated the amount to block removal"
+  ],
+  "analysis_steps": [
+    "Confirm the removal ground is diversity (the one-year cap does NOT apply to federal-question removal)",
+    "Count one year from commencement of the action in state court, not from when the case became removable",
+    "If past one year, ask whether the plaintiff acted in bad faith to defeat removal (e.g., kept a sham defendant in the case)",
+    "Separately confirm the 30-day removal window from receipt of the paper showing removability"
+  ],
+  "exam_traps": [
+    "\"The clock runs from when the case first became removable\" — wrong: the one-year cap runs from commencement of the action",
+    "\"The one-year limit applies to all removals\" — wrong: it applies only to diversity-based removal",
+    "\"The one-year cap is absolute\" — wrong: bad-faith conduct by the plaintiff lifts it"
+  ],
+  "distinctions": [
+    "vs. the 30-day removal window (CP-007): 30 days runs from the paper showing removability; one year runs from commencement — both must be satisfied for diversity removal",
+    "vs. forum-defendant rule: a separate diversity-removal bar based on WHO the defendant is, not WHEN"
+  ],
+  "wrong_answer_patterns": [
+    "Applying the one-year cap to federal-question removal",
+    "Starting the year when the non-diverse party exits rather than at commencement",
+    "Ignoring the bad-faith exception"
+  ],
+  "memory_hook": "Diversity removal expires at age one.",
+  "example": "P (Texas) sues D1 (Texas) and D2 (Florida) in Texas state court. Fourteen months in, P drops D1. D2 removes within 30 days. Removal is untimely — more than one year from commencement — unless D2 shows P kept D1 in the case in bad faith to block removal.",
+  "visual_hook": "A birthday cake with a single candle melting over a moving van stuck at a federal courthouse gate",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: a moving van loaded with case files idles at the closed gate of a grand federal courthouse; on the van's hood sits a small birthday cake with ONE candle burned to a stub, wax dripping; the gate guard points at the candle. Single focal action, no readable text, no real people, clean editorial-cartoon style.",
+  "editorial_status": "draft",
+  "review_notes": "Sample authored in pass 2 to demonstrate target quality. Unverified until William's review."
+}
