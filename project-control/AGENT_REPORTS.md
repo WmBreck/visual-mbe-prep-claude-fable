@@ -404,3 +404,31 @@ One subject (CivPro, the 40 live Supabase rules) complete and in the hands of 10
 2. Begin the week-1 CivPro review using the 5-point checklist (pipeline/PIPELINE.md, Stage 4).
 3. A credentialed agent runs `pipeline/enrich.py --api` for the 32 missing CivPro image prompts + gap fields, then `tutor/eval/run_eval.py --live` to validate the tutor prompt against the real model.
 4. Adopt `tutor/worker-proposed.js` via branch → PR → Cloudflare preview.
+
+## Agent Report — 2026-06-12 — Pass 3: Strategy Revision (accepted review incorporated)
+
+### Agent
+Claude Fable 5 (claude.ai). Task classification: B — Architecture/Strategy per the Model Escalation Protocol.
+
+### Branch
+`work/mvp-pass-3-strategy-revision` (off `work/mvp-pass-2`; sandbox repo only; production untouched; no new features implemented)
+
+### Task
+Incorporate the accepted strategic-review conclusions into the planning documents.
+
+### Files changed
+- `MVP-30-DAY.md` — rewritten (Revision 2): pilot reframed as final-review supplement; prerequisite gate added (P1 yield analysis, P2 usability tests, P3 competitive scan incl. Critical Pass + SketchyMedical analog); pre-committed data-interpretation rules; imaged-vs-unimaged comparison struck with confounds documented; review checklist split A/B/C so no reviewer verifies NCBE testing history from memory; tutor decoupled to opt-in beta behind its own live-eval gate; counsel review scheduled week 1.
+- `MVP-60-DAY.md` — rewritten (Revision 2): pay-intent gate removed and replaced (unprompted return usage primary, disappointment signal secondary, conditional value as color only); payments decision defaults to the February plan unless behavioral signal is unambiguous; day-60 headline deliverable is a judgment-grounded February-2027 plan.
+- `LESSONS_LEARNED_FROM_PASS_2.md` — new: eight documented errors with consequences, fixes, and durable rules; meta-lesson (constructive vs. evidential discipline); artifact status table noting two Sonnet-tier alignment follow-ups (PIPELINE.md Stage-4 checklist language; visuals/SPEC.md closing measurement paragraph).
+- `project-control/AGENT_REPORTS.md` — this report.
+
+### Checks
+- Re-read both revised roadmaps against the eight required revision points; all eight addressed inline, each at the point of use rather than in an appendix.
+- MVP-LONG-TERM.md inspected: stands without revision (its February-2027 center of gravity is strengthened, not contradicted).
+
+### Known limits
+- No push credentials in this environment; branch committed locally and delivered as a patch for Breck to apply/push. No PR opened.
+- Two minor doc-alignment tasks deliberately deferred to Sonnet (noted in LESSONS_LEARNED status table) to keep this pass strategy-only per the brief.
+
+### Recommended next step
+Run P1 (yield analysis) immediately — it is the prerequisite gate with the longest decision tail (fill-or-relabel) and a Sonnet-tier task that can start today.
