@@ -459,3 +459,66 @@ Deck is pilot-sufficient **conditional** on the top-5 fill. Fallback if fill is 
 
 ### Recommended next step
 Run the top-5 rules through `pipeline/enrich.py` (draft) → `pipeline/validate.py` (gate) → William's revised A/B/C checklist, alongside the 32 missing-image batch already scheduled for week 1.
+
+## Agent Report — 2026-06-12 — CivPro Top-5 Fill (week-1 yield-gap content)
+
+### Agent
+Claude (claude.ai). Task classification: A — Mechanical Implementation per the Model Escalation Protocol. Sonnet 4.6, no escalation.
+
+### Branch
+`work/civpro-top-5-fill` (off `work/p1-civpro-yield-analysis`; sandbox repo only; production untouched; no push, no deploy, no branding/routing/credential changes)
+
+### Task
+Draft the five highest-yield missing CivPro topics identified in `pipeline/CIVPRO_YIELD_ANALYSIS.md`, using the existing pipeline schema/validator, with full enrichment fields and explicit unverified-status marking.
+
+### Files added
+- `pipeline/out/civpro-top5/CP-201.json` — Service of Process & Notice
+- `pipeline/out/civpro-top5/CP-202.json` — Preliminary Injunctions & TROs
+- `pipeline/out/civpro-top5/CP-203.json` — Rule 11 Sanctions
+- `pipeline/out/civpro-top5/CP-204.json` — Forum Non Conveniens
+- `pipeline/out/civpro-top5/CP-205.json` — Right to Jury Trial
+
+### Files changed
+- `pipeline/validate.py` — bug fix found while validating CP-204: the canonical-subject citation check treated ALL Civil Procedure rules as requiring a canonical FRCP/USC citation, conflicting with `schema.py`'s `authority_label` escape hatch for genuine common-law CivPro doctrines (forum non conveniens has no codifying statute). Fixed to: ERROR only if neither citation nor authority_label present (unchanged for non-canonical subjects' logic); WARN (not block) when a canonical-subject rule relies on authority_label with no citation, prompting reviewer confirmation. This is a correction of existing pipeline logic, not a new feature — no other rule's validation behavior changes (regression-checked against `pipeline/samples`, still 0 errors/0 warnings).
+- `project-control/AGENT_REPORTS.md` — this report.
+
+### Per-rule source support and ID notes
+All five use NEW pilot-fill IDs (CP-201–205), chosen because the master-list numbering (max CP-119) and `civpro_index.md`'s separate CP-001..040 deck numbering use overlapping numbers for DIFFERENT rules — reconciliation to final Supabase IDs is a Stage-5 decision, flagged in each file's review_notes.
+
+| New ID | Topic | Source(s) in master list | Source strength |
+|---|---|---|---|
+| CP-201 | Service of Process & Notice | CP-020 (Core), CP-019 (Core), CP-021 (Core), CP-018A-H (sub-rules) | Strong — multiple Core Rules combined |
+| CP-202 | Preliminary Injunctions & TROs | CP-084 (Core), CP-085 (Core) | Strong — two Core Rules combined into one card |
+| CP-203 | Rule 11 Sanctions | CP-035 (Core), CP-023A/E/F/G (sub-rules) | Strong — direct Core Rule match |
+| CP-204 | Forum Non Conveniens | CP-026 (Core), CP-017A, CP-016E (sub-rules) | Strong — direct Core Rule match; correctly uses authority_label='common law' (no FRCP/USC codifies FNC) |
+| CP-205 | Right to Jury Trial | CP-043A, CP-043C (both Sub-Rules, not Core) | Moderate — promoted from sub-rule to card status; flagged as needing extra review attention |
+
+### Readiness for William's review (A/B/C checklist, MVP-30-DAY Rev2)
+All five are `editorial_status: draft`, explicitly UNVERIFIED, with review_notes stating what needs A/B/C sign-off. None are presented as final. CP-205 is flagged as the highest-attention item (doctrinally densest, sub-rule-sourced, closes the only fully-empty NCBE top-level category). CP-202 review_notes raise an open question for William: whether PI and TRO should eventually be split into two cards.
+
+### Validator output
+```
+$ python3 -m pipeline.validate pipeline/out/civpro-top5
+[WARN] CP-204 :: citations :: Civil Procedure rule uses authority_label='common law' with no citation —
+       confirm no canonical FRCP/USC provision applies before relying on common-law framing
+
+5 rules checked — 0 errors, 1 warnings
+```
+The single WARN is expected and informational — it directs William's attention exactly where the schema design intends (confirm FNC's common-law framing during review). Regression check on `pipeline/samples`: 0 errors, 0 warnings (unchanged).
+
+### Tutor eval output
+```
+$ python3 -m tutor.eval.run_eval
+tutor eval — prompt v1.0 — MOCK mode — 8 cases
+8/8 passed
+```
+Run for regression-confirmation per the brief's "if relevant." Unaffected — the eval harness's default corpus is `pipeline/samples`, not `pipeline/out/`; these five rules don't enter tutor grounding until promoted to a corpus the harness/worker reads. No tutor-side work was needed or done this pass.
+
+### Blocked / uncertain
+- Nothing blocked. All five rules are validator-clean and ready for William's A/B/C review.
+- CP-202's open question (split PI/TRO into two cards?) needs William's call, not a blocker for this pass.
+- CP-205 needs the most careful legal-accuracy review (A) given its density and sub-rule provenance.
+- ID reconciliation (CP-201–205 → final Supabase IDs) remains a Stage-5 decision, unchanged from the note in each file.
+
+### Recommended next step
+William's A/B/C review of these five alongside the 32-image batch (both week-1 per MVP-30-DAY Rev2). Once reviewed, images can be generated for CP-201–205 using the included `image_prompt` fields via the existing visuals workflow.

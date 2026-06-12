@@ -1,0 +1,42 @@
+{
+  "rule_id": "CP-204",
+  "subject": "Civil Procedure",
+  "short_name": "Forum Non Conveniens",
+  "rule_text": "A federal court may dismiss an action under the doctrine of forum non conveniens when an adequate alternative forum exists (typically a foreign court) and the balance of private and public interest factors strongly favors litigating there instead.",
+  "citations": [],
+  "authority_label": "common law",
+  "citation_urls": [],
+  "issue_spotting": [
+    "Most or all of the witnesses, evidence, and events are located in a FOREIGN COUNTRY, not just another U.S. district",
+    "A defendant argues the case should be heard in another nation's courts entirely",
+    "Facts emphasize that the plaintiff chose the U.S. forum for tactical reasons (e.g., more favorable law or damages) despite weak connections to it",
+    "The question asks about DISMISSAL rather than transfer"
+  ],
+  "analysis_steps": [
+    "Confirm an ADEQUATE ALTERNATIVE FORUM exists — usually a foreign court where the defendant is amenable to process and the claim can be heard (an alternative forum that cannot hear the case at all is not adequate)",
+    "Weigh PRIVATE interest factors: ease of access to evidence and witnesses, availability of compulsory process, cost of obtaining willing witnesses, and other practical trial concerns",
+    "Weigh PUBLIC interest factors: court congestion, local interest in the controversy, and avoiding unnecessary problems applying foreign law",
+    "Confirm the remedy is DISMISSAL (often with conditions, such as the defendant's consent to jurisdiction abroad and to toll the statute of limitations), not transfer",
+    "Distinguish from §1404(a) transfer, which only moves a case between U.S. federal districts and is unavailable when the more convenient forum is outside the federal system"
+  ],
+  "exam_traps": [
+    "\"The court should just transfer the case to the more convenient forum\" — wrong when the more convenient forum is a FOREIGN court: § 1404(a) transfer only works between U.S. federal districts; the tool for a foreign forum is forum non conveniens dismissal",
+    "\"A plaintiff's chosen forum is presumptively respected regardless of connections\" — wrong: while a plaintiff's choice gets deference (more so for a resident plaintiff), it can be overcome when the balance of private/public factors strongly favors the foreign forum, especially for a foreign plaintiff",
+    "\"Dismissal under FNC ends the matter with no further conditions\" — wrong: courts often condition dismissal on the defendant's agreement to submit to jurisdiction abroad and waive statute-of-limitations defenses there"
+  ],
+  "distinctions": [
+    "vs. § 1404(a) transfer for convenience (CP-012/CP-024, in the 40-rule deck): transfer moves the case to another federal district WITHIN the U.S. court system; FNC dismisses the case so it can be refiled in a different country's courts entirely.",
+    "vs. improper venue dismissal/transfer (CP-025): improper venue means the chosen district fails the venue statute's requirements; FNC assumes venue is technically proper but a foreign forum is so clearly superior that the case shouldn't proceed here at all."
+  ],
+  "wrong_answer_patterns": [
+    "Choosing 'transfer' as the remedy when the more convenient forum is a foreign country",
+    "Treating the plaintiff's forum choice as untouchable regardless of the facts",
+    "Ignoring the adequate-alternative-forum threshold requirement"
+  ],
+  "memory_hook": "Wrong country, not wrong district — dismiss, don't transfer.",
+  "example": "Two foreign nationals are injured in a plane crash in their home country, on a flight operated by a foreign airline, with all witnesses and wreckage located abroad. They sue the U.S.-based manufacturer in U.S. federal court. The manufacturer can move to dismiss on forum non conveniens grounds: an adequate forum exists abroad, virtually all evidence and witnesses are there, and the foreign plaintiffs' choice of a U.S. forum receives less deference than a U.S. resident's would.",
+  "visual_hook": "A globe with a single pin stuck in a distant country while a small boat labeled with a luggage-tag style icon sails away from a nearby harbor toward that pin",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: a tabletop globe shows a single map-pin stuck in a distant continent; in the foreground, a small toy boat carrying a stack of file folders sails away from a nearby harbor model toward the pin's direction, leaving the harbor empty. Single focal action, no readable text, no real people, clean editorial-cartoon style.",
+  "editorial_status": "draft",
+  "review_notes": "PILOT FILL (week-1 top-5, P1 yield analysis gap I.D). Drafted from master-list CP-026 (Forum Non Conveniens, Core Rule) and sub-rules CP-017A (FNC Basic Rule), CP-016E (FNC vs Transfer). ID CP-204 is a NEW pilot-fill identifier (see CP-201 note). authority_label='common law' used deliberately: FNC is a judge-made doctrine (Gulf Oil v. Gilbert / Piper Aircraft line) without a codifying FRCP/USC provision, per pipeline/schema.py's AUTHORITY_LABELS and PROJECT_CONTROL.md's guidance that common-law subjects must not be given a false canonical citation. UNVERIFIED — needs William's full A/B/C review: (A) confirm the adequate-alternative-forum standard, the private/public factor framing, and the dismissal-with-conditions point are accurately stated without a citation crutch; (B) confirm the vs-transfer distinction is the right emphasis for MBE purposes; (C) exam-frequency assumed, not cross-checked."
+}

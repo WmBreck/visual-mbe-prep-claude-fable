@@ -1,0 +1,42 @@
+{
+  "rule_id": "CP-202",
+  "subject": "Civil Procedure",
+  "short_name": "Preliminary Injunctions & TROs",
+  "rule_text": "A preliminary injunction or temporary restraining order may issue under FRCP 65 only on a showing of likely success on the merits, likely irreparable harm absent relief, that the balance of equities favors the movant, and that an injunction serves the public interest.",
+  "citations": ["FRCP 65"],
+  "authority_label": "",
+  "citation_urls": ["https://www.law.cornell.edu/rules/frcp/rule_65"],
+  "issue_spotting": [
+    "A party seeks to stop the other side from doing something RIGHT NOW, before trial",
+    "Facts describe harm that 'can't be undone' by money damages later (a building about to be demolished, a trade secret about to be disclosed)",
+    "A request is made 'without notice to the other side' or 'ex parte'",
+    "The fact pattern mentions a bond, security, or how long an order lasts"
+  ],
+  "analysis_steps": [
+    "Identify whether the request is for a preliminary injunction (PI) or a temporary restraining order (TRO) — TROs are the emergency, often ex parte, short-duration version",
+    "For a TRO without notice: confirm specific facts show immediate and irreparable injury before the adverse party can be heard, AND the movant's attorney certifies efforts made to give notice (or why notice should be excused)",
+    "Apply the four-factor PI test: (1) likelihood of success on the merits, (2) likely irreparable harm without relief, (3) balance of hardships/equities, (4) public interest",
+    "Check the bond requirement: the court must require the movant to give security for costs/damages if the injunction turns out to be wrongly issued (FRCP 65(c))",
+    "Note duration limits for an ex parte TRO (generally no more than 14 days absent extension) and that it leads to a prompt hearing on a PI"
+  ],
+  "exam_traps": [
+    "\"A TRO can be granted just because the movant is likely to win\" — wrong: likelihood of success alone is not enough; immediate, irreparable harm before the other side can be heard is the defining feature of a TRO",
+    "\"Money damages can never be 'irreparable harm'\" — generally true but tested as an absolute by the exam when the real issue is whether an ADEQUATE remedy at law exists; the trap is failing to ask whether damages would actually be collectible/calculable",
+    "\"No bond is required if the movant is clearly right\" — wrong: FRCP 65(c) requires security as a precondition to issuing the injunction, regardless of how strong the merits look"
+  ],
+  "distinctions": [
+    "vs. summary judgment (CP-024, in the 40-rule deck): SJ resolves the case (or a claim) on the merits before trial when there's no genuine dispute of material fact; a PI/TRO is provisional relief that preserves the status quo WHILE the case is litigated — granting a PI is not a ruling on the merits.",
+    "vs. permanent injunction: a permanent injunction is final relief granted after a decision on the merits; PI/TRO are temporary measures pending that decision."
+  ],
+  "wrong_answer_patterns": [
+    "Treating 'likely to win' as sufficient by itself for either a TRO or a PI",
+    "Skipping the bond requirement",
+    "Confusing a PI's effect with a final judgment on the merits"
+  ],
+  "memory_hook": "Four factors, one bond, hold the line.",
+  "example": "A former employee is about to email a competitor a confidential client list. The employer sues and, the same day, asks the court — without notifying the employee — to immediately bar the email. A TRO can issue ex parte because the harm (irreversible disclosure) would occur before the employee could be heard; the court must still require the employer to post a bond, and the TRO will be followed promptly by a hearing on a preliminary injunction.",
+  "visual_hook": "A hand slamming a glass dome over a small flame the instant before it spreads, with a tiny ticket stub reading a countdown tucked underneath the dome",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: a large hand presses a glass bell jar down over a single small candle flame just as a spark leaps toward a row of dry papers; beneath the jar's base sits a small ticket-style tag with a clock-face icon (no numerals/text) suggesting a countdown; a small coin rests beside the jar as a token of security. Single focal action, no readable text anywhere, no real people, clean editorial-cartoon style.",
+  "editorial_status": "draft",
+  "review_notes": "PILOT FILL (week-1 top-5, P1 yield analysis gap III.A). Drafted from master-list CP-084 (Preliminary Injunction) and CP-085 (TRO Requirements), combined into one card per the visual spec's one-focal-action principle and the 5-rule cap; the rule text and analysis steps cover both the PI four-factor test and the TRO-specific emergency/ex-parte/duration features. ID CP-202 is a NEW pilot-fill identifier (see CP-201 note on numbering reconciliation). UNVERIFIED — needs William's full A/B/C review: (A) confirm the four-factor PI standard and TRO duration/notice rules as stated are accurate and not oversimplified by combining two source rules into one card; (B) confirm the bond-requirement trap and the example are realistic; (C) exam-frequency assumed, not cross-checked. Open question for review: should TRO get its own card in a later pass once this subject has more room, given it is tested as a distinct procedural posture?"
+}

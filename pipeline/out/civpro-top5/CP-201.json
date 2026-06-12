@@ -1,0 +1,42 @@
+{
+  "rule_id": "CP-201",
+  "subject": "Civil Procedure",
+  "short_name": "Service of Process & Notice",
+  "rule_text": "A defendant must be served with a summons and complaint by a method reasonably calculated to give actual notice and an opportunity to be heard, and federal service is governed by FRCP 4.",
+  "citations": ["FRCP 4"],
+  "authority_label": "",
+  "citation_urls": ["https://www.law.cornell.edu/rules/frcp/rule_4"],
+  "issue_spotting": [
+    "A plaintiff serves a defendant in an unusual way (leaving papers with a roommate, mailing to a work address, posting on a door)",
+    "A defendant claims they 'never got the papers' or learned of the suit by accident",
+    "A corporate defendant is served by handing papers to a low-level employee or receptionist",
+    "Facts mention service abroad, or a defendant who is hard to locate"
+  ],
+  "analysis_steps": [
+    "Identify the defendant type: individual, corporation, or entity served abroad",
+    "Check the method against FRCP 4(e) (individuals: personal delivery, leaving copies at usual abode with a person of suitable age and discretion who resides there, or delivery to an authorized agent) or 4(h) (corporations: an officer, managing/general agent, or agent authorized by appointment or law)",
+    "If the method doesn't fit those categories, check whether it satisfies the law of the state where the district court sits or where service was made (FRCP 4(e)(1))",
+    "Separately confirm constitutional notice: was the method reasonably calculated, under the circumstances, to apprise the defendant and afford a chance to respond?",
+    "If service was waived, confirm the waiver mechanics (60 days to answer, 90 if abroad) rather than treating waiver as a jurisdictional defect"
+  ],
+  "exam_traps": [
+    "\"Leaving the summons with any adult at the defendant's house is good service\" — wrong: for individuals it must be left at the defendant's usual abode with someone who resides there and is of suitable age and discretion, not just any adult anywhere",
+    "\"Service on a corporation's receptionist is automatically improper\" — wrong: it depends on whether that person is an officer, managing/general agent, or an agent authorized by appointment or law to receive process — a receptionist with no such authority is improper, but the analysis turns on authority, not job title alone",
+    "\"If the defendant never actually saw the papers, service is invalid\" — wrong: service can be constitutionally adequate (reasonably calculated to give notice) even if the defendant, through their own inattention, never reads it"
+  ],
+  "distinctions": [
+    "vs. personal jurisdiction (minimum contacts, CP-009/CP-010): service is the MECHANISM for giving notice; PJ is the court's POWER over the defendant. A defendant can be properly served yet still lack minimum contacts with the forum.",
+    "vs. waiver of service: waiver is a cooperative shortcut (defendant gets extra time to answer in exchange for not requiring formal service) — it is not a concession that PJ or venue is proper, and PJ/venue defenses survive a waiver of service."
+  ],
+  "wrong_answer_patterns": [
+    "Treating any delivery to 'someone at the address' as good service on an individual",
+    "Conflating proper service with proper personal jurisdiction",
+    "Assuming actual receipt is required, or that actual receipt alone cures an improper method"
+  ],
+  "memory_hook": "Right method, right person, real notice.",
+  "example": "A process server hands the summons and complaint to the defendant's 16-year-old houseguest who is staying at the defendant's apartment for the week. Service on an individual under FRCP 4(e)(2)(B) requires leaving papers at the individual's dwelling with someone of suitable age and discretion who RESIDES there — a temporary houseguest does not reside there, so service is defective even though the defendant's address was correct.",
+  "visual_hook": "A mail carrier trying to hand a thick envelope to a cardboard cutout standing in for the real resident at the door",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: a uniformed courier extends a sealed envelope toward a life-size cardboard cutout figure propped in a doorway, while the real resident peeks from an upstairs window unnoticed; a small porch sign shows a house-shaped icon. Single focal action, no readable text anywhere, no real people, clean editorial-cartoon style.",
+  "editorial_status": "draft",
+  "review_notes": "PILOT FILL (week-1 top-5, P1 yield analysis gap I.C). Drafted by combining master-list CP-020 (Service of Process: Methods), CP-019 (Notice & Opportunity to Be Heard), CP-021 (Service on Corporations), and sub-rules CP-018A-H. ID CP-201 is a NEW pilot-fill identifier chosen to avoid collision with both the master-list numbering (max CP-119) and civpro_index.md's separate CP-001..040 deck numbering, which use overlapping numbers for different rules. Final ID reconciliation for Supabase is a Stage-5 decision, not made here. UNVERIFIED — needs William's full A/B/C review: (A) confirm FRCP 4(e)/(h) statements are accurate as combined from multiple source sub-rules; (B) confirm the trap framing and example are realistic MBE-style traps; (C) exam-frequency for the chosen traps is assumed, not cross-checked against released questions."
+}

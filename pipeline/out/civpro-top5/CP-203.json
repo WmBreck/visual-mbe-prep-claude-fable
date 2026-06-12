@@ -1,0 +1,42 @@
+{
+  "rule_id": "CP-203",
+  "subject": "Civil Procedure",
+  "short_name": "Rule 11 Sanctions",
+  "rule_text": "By signing, filing, or advocating a pleading or motion, an attorney certifies it is not for an improper purpose, is warranted by existing law or a nonfrivolous argument to change it, and has evidentiary support, and a court may impose sanctions for violations after notice and a 21-day safe-harbor opportunity to withdraw or correct the filing.",
+  "citations": ["FRCP 11"],
+  "authority_label": "",
+  "citation_urls": ["https://www.law.cornell.edu/rules/frcp/rule_11"],
+  "issue_spotting": [
+    "A party files something that appears to be for harassment, delay, or to increase costs",
+    "A complaint makes factual allegations that turn out to have no evidentiary basis",
+    "A legal argument is clearly contrary to existing law and doesn't acknowledge it's asking for a change",
+    "A motion for sanctions is filed, and the timeline of notice/withdrawal matters"
+  ],
+  "analysis_steps": [
+    "Identify the certification at issue: improper purpose, legal basis (warranted by law or a nonfrivolous argument for changing it), or factual basis (evidentiary support or likely to have support after investigation)",
+    "If a party moves for sanctions, confirm the SAFE HARBOR: the motion must be served on the opposing party at least 21 days before filing with the court, giving them a chance to withdraw or correct the challenged filing",
+    "If the court acts on its own (sua sponte), confirm it issued a show-cause order — but note the safe-harbor withdrawal opportunity does NOT apply to court-initiated sanctions",
+    "Identify the appropriate sanction: limited to what is sufficient to deter repetition — may include nonmonetary directives, penalties, or (in limited circumstances) fee-shifting",
+    "Check whether monetary sanctions for a legal-contention violation are sought against a REPRESENTED party — these are generally not permitted against the party itself for that type of violation"
+  ],
+  "exam_traps": [
+    "\"A party can move for Rule 11 sanctions and file it with the court immediately\" — wrong: the moving party must serve the motion first and wait 21 days (safe harbor) before filing it with the court, giving the other side a chance to withdraw the offending filing",
+    "\"The 21-day safe harbor applies no matter who raises the issue\" — wrong: it applies to party-initiated motions; a court acting on its own initiative is not bound by the safe-harbor withdrawal period",
+    "\"Rule 11 sanctions are punishment for losing\" — wrong: losing an argument is not itself a violation; the standard is whether the filing was warranted/nonfrivolous and had evidentiary support when made, not whether it ultimately succeeded"
+  ],
+  "distinctions": [
+    "vs. discovery sanctions (Rule 37, not in the 40-rule deck): Rule 11 polices the certifications made when SIGNING AND FILING papers; Rule 37 sanctions failures during the DISCOVERY process (e.g., failing to disclose, violating a discovery order).",
+    "vs. a losing argument on the merits: a legally creative but candidly-labeled argument for changing existing law is PROTECTED by Rule 11(b)(2); the trap is treating 'novel' as synonymous with 'sanctionable.'"
+  ],
+  "wrong_answer_patterns": [
+    "Allowing a Rule 11 motion to be filed with the court without the 21-day safe-harbor service first",
+    "Applying the safe-harbor period to court-initiated sanctions",
+    "Treating an unsuccessful legal theory as automatically sanctionable"
+  ],
+  "memory_hook": "Sign it straight, or wait 21 days.",
+  "example": "Defense counsel discovers that the plaintiff's complaint relies on a financial statement that plaintiff's own files show is fabricated. Counsel drafts a Rule 11 motion and serves it on plaintiff's counsel, warning that it will be filed with the court in three weeks if the complaint isn't withdrawn or amended. Eighteen days later, with no response, defense counsel files the motion with the court — this satisfies the 21-day safe harbor (served well before filing) and the court may now consider sanctions.",
+  "visual_hook": "A signature pen hovering over a document while a small hourglass with exactly 21 grains of sand sits beside it, one grain mid-fall",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: an oversized fountain pen hovers just above a stack of papers about to sign; beside the papers sits a small hourglass containing visibly countable sand grains with one grain frozen mid-fall between the bulbs; a single document on the stack has a slight tear at one corner, hinting it could still be pulled back. Single focal action, no readable text or numerals anywhere, no real people, clean editorial-cartoon style.",
+  "editorial_status": "draft",
+  "review_notes": "PILOT FILL (week-1 top-5, P1 yield analysis gap III.C). Drafted from master-list CP-035 (Rule 11 Sanctions, Core Rule) and sub-rules CP-023A/E/F/G (certification overview, court-initiated sanctions, types of sanctions, limits on monetary sanctions). ID CP-203 is a NEW pilot-fill identifier (see CP-201 note). UNVERIFIED — needs William's full A/B/C review: (A) confirm the safe-harbor mechanics and the represented-party monetary-sanction limit are stated accurately; (B) confirm the example's timeline (served, then filed after 21 days) is a clean illustration; (C) exam-frequency assumed, not cross-checked against released questions."
+}

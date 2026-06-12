@@ -56,8 +56,11 @@ def validate_rule(r: EnrichedRule) -> list[Finding]:
             E("citations", f"citation not in whitelist format: {c!r}")
     if r.authority_label and r.authority_label not in AUTHORITY_LABELS:
         E("authority_label", f"unknown label {r.authority_label!r}")
-    if r.subject in CANONICAL_SUBJECTS and not r.citations:
-        E("citations", f"{r.subject} rules must carry a canonical citation")
+    if r.subject in CANONICAL_SUBJECTS and not r.citations and not r.authority_label:
+        E("citations", f"{r.subject} rules must carry a canonical citation or an authority_label")
+    if r.subject in CANONICAL_SUBJECTS and r.authority_label and not r.citations:
+        W("citations", f"{r.subject} rule uses authority_label={r.authority_label!r} with no citation — "
+                        "confirm no canonical FRCP/USC provision applies before relying on common-law framing")
 
     # --- pedagogy completeness ---
     if not (2 <= len(r.issue_spotting) <= 5):

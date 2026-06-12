@@ -1,0 +1,42 @@
+{
+  "rule_id": "CP-205",
+  "subject": "Civil Procedure",
+  "short_name": "Right to Jury Trial",
+  "rule_text": "The Seventh Amendment preserves the right to a jury trial in suits at common law where the amount in controversy exceeds twenty dollars, and a party who fails to serve and file a timely written jury demand waives that right.",
+  "citations": ["U.S. Const. amend. VII"],
+  "authority_label": "",
+  "citation_urls": ["https://www.law.cornell.edu/constitution/seventh_amendment"],
+  "issue_spotting": [
+    "A claim seeks LEGAL relief (money damages) as opposed to EQUITABLE relief (injunction, specific performance)",
+    "A case mixes legal and equitable claims arising from the same facts",
+    "A party fails to make a written jury demand within the required time after the last pleading raising the issue",
+    "Facts involve a claim that didn't exist at common law in 1791 (e.g., a modern statutory claim) and ask whether a jury right attaches"
+  ],
+  "analysis_steps": [
+    "Ask: is the remedy sought primarily LEGAL (damages) or EQUITABLE (injunction, declaratory relief, specific performance, accounting)? The Seventh Amendment attaches to legal claims, not equitable ones",
+    "For claims that didn't exist in 1791 (statutory causes of action), ask whether the claim and remedy are analogous to a historical action at law — if the remedy is damages-like, the jury right likely attaches even though the claim is modern",
+    "If legal and equitable claims/issues are combined in one case, identify which factual issues are common to both — those common issues are generally tried by the jury FIRST, preserving the jury's role",
+    "Confirm a TIMELY WRITTEN DEMAND was served and filed — failure to demand within the time set by FRCP 38 results in WAIVER of the jury right, even if the underlying claim is legal",
+    "Remember the Seventh Amendment has not been held to apply to the states via incorporation in the same way as most other Bill of Rights provisions — but federal courts apply it regardless of whether the underlying claim arises under state law (Erie does not displace the federal jury-trial right)"
+  ],
+  "exam_traps": [
+    "\"This is an equitable claim, so no jury — case closed\" — wrong when legal and equitable claims are combined: the court must still empanel a jury for any LEGAL claims (or common factual issues), trying those issues before or alongside the equitable ones, not simply denying a jury altogether",
+    "\"No jury trial is available because this statutory claim didn't exist in 1791\" — wrong: courts ask whether the claim and remedy are ANALOGOUS to a historical legal action, not whether the exact cause of action existed",
+    "\"The jury right is automatic once you sue for damages\" — wrong: the right must be timely and properly DEMANDED in writing under FRCP 38, or it is waived regardless of the claim's legal nature"
+  ],
+  "distinctions": [
+    "vs. JMOL (CP-025/026, in the 40-rule deck): JMOL is a MOTION made once a jury trial is already underway, testing whether the evidence permits a reasonable jury to find for a party; the Seventh Amendment question is the prior, threshold question of whether there's a RIGHT to have a jury decide the issue at all.",
+    "vs. bench trial by stipulation: parties can waive a jury right by agreement even if it would otherwise attach — the right is the parties' to waive, not a structural requirement that survives regardless of their choices."
+  ],
+  "wrong_answer_patterns": [
+    "Denying any jury trial in a case that mixes legal and equitable claims",
+    "Focusing on whether the cause of action is 'old' rather than whether the remedy is damages-like",
+    "Ignoring the FRCP 38 written-demand and waiver mechanics"
+  ],
+  "memory_hook": "Damages need a demand, or the jury's gone.",
+  "example": "A plaintiff sues for breach of contract (seeking $50,000 in damages) and, in the same complaint, seeks an injunction barring the defendant from competing. The damages claim is legal and triggers the Seventh Amendment right; the injunction claim is equitable. If the plaintiff fails to file a written jury demand within 14 days after the last pleading directed to the damages issue, the jury right on THAT claim is waived even though it was originally available — the court would then decide the damages claim itself, alongside the injunction request.",
+  "visual_hook": "An old-fashioned ticket stub being torn in half by a clock hand sweeping past a deadline mark, with twelve empty chairs fading into the background",
+  "image_prompt": "Editorial cartoon, warm parchment background (#f7f4ef), muted inks: an oversized clock face dominates the scene, its single hand sweeping past a small flag marker on the rim; at the moment the hand passes, a ticket stub tears cleanly in two and falls; in the soft background, a row of twelve empty wooden chairs fades toward transparency. Single focal action, no readable text or numerals, no real people, clean editorial-cartoon style.",
+  "editorial_status": "draft",
+  "review_notes": "PILOT FILL (week-1 top-5, P1 yield analysis gap IV.A — the only entirely-empty top-level NCBE category, per CIVPRO_YIELD_ANALYSIS.md). Drafted from master-list sub-rules CP-043A (Right to Jury Trial Overview) and CP-043C (Demanding a Jury Trial); note these are SUB-RULES in the master list, not Core Rules, so this card represents a promotion to full-card status for pilot coverage rather than a direct Core Rule pull-forward. ID CP-205 is a NEW pilot-fill identifier (see CP-201 note). UNVERIFIED — needs William's full A/B/C review, with particular attention to: (A) the legal-vs-equitable framework and the 'historical analog' test for statutory claims, and the Erie-related aside (this is the most doctrinally dense of the five and the one most likely to need trimming); (B) whether the scope is right for a single card or should be split in a future pass; (C) exam-frequency assumed, not cross-checked. This is also the rule pass-2/3 flagged as closing 'the only fully-empty top-level category' — its correctness matters disproportionately to the deck's credibility on jury-trial topics generally."
+}
