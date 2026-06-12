@@ -14,6 +14,21 @@ Every meaningful change should add an entry with:
 - Verification performed
 - Known risks or follow-up
 
+## 2026-06-12 — Build S0 authority corpus
+
+- Branch: `work/s0-authority-corpus`
+- Files touched: `pipeline/authority_fetch.py`, `pipeline/authority/`, `pipeline/tests/`,
+  and relevant project-control documentation.
+- Added a Python-stdlib-only citation extractor and canonical authority fetcher.
+- Generated 30 cleaned, hashed authority records plus a corpus manifest covering
+  all currently enriched-rule citations.
+- Added phrase, cleanliness, schema, hash-integrity, manifest-coverage, and
+  re-fetch hash-stability tests.
+- Constitution Congress rejects CLI requests with HTTP 403, so Amendment VII
+  uses the official National Archives transcript fallback.
+- No production services, credentials, site files, routing, deployment,
+  Supabase, or S1-S5 implementation were touched.
+
 ## 2026-05-30 — Update PR #14 with current main
 
 - Branch: `work/shared-rules-architecture-stabilization`

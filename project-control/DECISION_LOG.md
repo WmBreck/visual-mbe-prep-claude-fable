@@ -14,6 +14,35 @@ Each decision should include:
 
 ---
 
+## 2026-06-12 — Store S0 authority text as cleaned, hashed local files
+
+### Decision
+
+S0 authority records are generated locally with Python stdlib tooling from a
+curated citation-to-URL map. Records contain operative text only, source hashes,
+and best-effort subsection offsets. Missing cited authorities fail the test
+suite.
+
+### Rationale
+
+Downstream verification should evaluate supplied authority text rather than
+model recall. File-based records provide a reproducible sandbox implementation
+without credentials, production services, or schema changes.
+
+### Consequences
+
+- Cornell rule/statute notes, source credits, and navigation are excluded.
+- Amendment VII falls back to the official National Archives transcript when
+  Constitution Congress blocks non-browser requests.
+- S1-S5 may consume these files but remain unimplemented.
+
+### Revisit Trigger
+
+Revisit the Amendment VII source when Constitution Congress supports reliable
+automated retrieval, or when authority records move to an approved database.
+
+---
+
 ## 2026-05-30 — Pull requests are required unless explicitly waived
 
 ### Decision

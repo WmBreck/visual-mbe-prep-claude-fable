@@ -23,6 +23,9 @@ The goal is to keep project state durable in GitHub instead of relying on long c
 - Pull request: https://github.com/WmBreck/visual-mbe-prep/pull/14
 - PR status note: opened for review; not merged. This branch has been updated with current `origin/main` by merge commit to improve mergeability.
 - Production/default branch is not being modified directly by this workstream.
+- S0 authority corpus implementation is complete on sandbox branch
+  `work/s0-authority-corpus`; S1-S5 remain unimplemented and no production
+  service or deployment was touched.
 
 ## Live Properties
 

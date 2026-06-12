@@ -1,5 +1,78 @@
 # Agent Reports
 
+## Agent Report — 2026-06-12 — S0 Authority Corpus
+
+### Agent
+Codex
+
+### Branch
+`work/s0-authority-corpus`
+
+### Commit(s)
+Pending final commit for this report entry.
+
+### Pull Request
+None. This sandbox task requested a branch commit only and explicitly excluded
+work on the original repository.
+
+### Task Summary
+Implement only Step 1 / S0 Authority Corpus from
+`VERIFICATION_IMPLEMENTATION_PLAN.md`, without credentials, production
+services, deployment, or S1-S5 work.
+
+### Work Completed
+- Added a Python 3 stdlib CLI to extract enriched-rule citations and fetch a
+  curated lazy authority corpus.
+- Added citation normalization so subsection citations resolve to base
+  authority records.
+- Isolated operative rule/statute text while stripping page chrome, advisory
+  notes, source credits, amendment histories, and Rule 4 appended forms.
+- Generated 30 hashed authority records, citation coverage list, and manifest.
+- Added phrase, cleanliness, schema, hash-integrity, manifest-coverage, and
+  repeated-fetch hash-stability assertions.
+
+### Files Changed
+- `pipeline/authority_fetch.py` — S0 extract/fetch CLI.
+- `pipeline/authority/` — README, citation list, 30 authority records, manifest.
+- `pipeline/tests/` — stdlib S0 acceptance test module.
+- `project-control/CURRENT_STATE.md` — records S0 branch posture.
+- `project-control/OPEN_TASKS.md` — records S0 completion and S1-S5 remaining.
+- `project-control/CHANGE_LOG.md` — logs the S0 implementation.
+- `project-control/DECISION_LOG.md` — records the local hashed-authority design.
+- `project-control/AGENT_REPORTS.md` — this durable report.
+
+### Project-Control Files Updated
+- `project-control/CURRENT_STATE.md`
+- `project-control/OPEN_TASKS.md`
+- `project-control/CHANGE_LOG.md`
+- `project-control/DECISION_LOG.md`
+- `project-control/AGENT_REPORTS.md`
+
+### Tests / Checks Performed
+- `python3 -m pipeline.authority_fetch extract` — wrote 7 distinct citations.
+- `python3 -m pipeline.authority_fetch fetch` — 30 fetched, 0 missing.
+- `python3 -m pipeline.tests.test_authority_corpus` — 104 assertions, 0 failures.
+- `python3 -m pipeline.validate pipeline/samples` — 3 rules, 0 errors/warnings.
+- `python3 -m pipeline.validate pipeline/out/civpro-top5` — 5 rules, 0 errors,
+  1 pre-existing expected common-law warning for CP-204.
+- `python3 -m compileall -q pipeline`
+- `git diff --check`
+
+### Known Risks / Regressions to Verify
+- Constitution Congress returned HTTP 403 to the stdlib client. Amendment VII
+  therefore uses the official National Archives transcript fallback; revisit
+  when Constitution Congress permits reliable automated retrieval.
+- Cornell LII is the curated source mirror for seeded FRCP/FRE/U.S. Code text.
+  Its page-boundary conventions are covered by tests but may change later.
+- No site/runtime behavior changed; no mobile or Cloudflare testing applies.
+
+### Questions / Blockers
+None. Manifest `missing` is empty.
+
+### Recommended Next Step
+Review the S0 corpus diff and source fallback before scheduling S1 as a separate
+task.
+
 ## Agent Report — 2026-05-31 — PR 14 Narrow Cleanup
 
 ### Agent

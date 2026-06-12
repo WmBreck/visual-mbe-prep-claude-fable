@@ -4,6 +4,18 @@ This file captures active and deferred work so tasks are not lost in chat histor
 
 ## Current High-Priority Tasks
 
+### 0. Verification Implementation
+
+Status: S0 complete on `work/s0-authority-corpus`; S1-S5 not started
+
+Tasks:
+
+- [x] S0 lazy authority corpus: citation extraction, canonical text fetch/cleanup, manifest, and tests
+- [ ] S1 deterministic claim decomposition
+- [ ] S2 verification orchestration
+- [ ] S3 adversarial challenge framework
+- [ ] S5 exception routing and batch report
+
 ### 1. Project-Control Documentation Foundation
 
 Status: in progress
