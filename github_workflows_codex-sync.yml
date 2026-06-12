@@ -1,0 +1,41 @@
+name: Codex Sync Workflow
+
+on:
+  # Trigger on manual dispatch or on schedule
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'  # Every 6 hours
+
+jobs:
+  sync-codex-changes:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      
+      - name: Install dependencies
+        run: npm install octokit dotenv
+      
+      - name: Sync changes from Codex API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CODEX_API_KEY: ${{ secrets.CODEX_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: node .github/scripts/sync-codex.js
+      
+      - name: Push changes
+        run: |
+          git config --local user.email "codex-bot@visual-mbe-prep.local"
+          git config --local user.name "Codex Bot"
+          git add .
+          git commit -m "chore: sync changes from Codex API" || echo "No changes to commit"
+          git push

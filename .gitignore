@@ -1,0 +1,24 @@
+# Environment / secrets — never commit these
+.env
+.env.local
+.env.*.local
+*.env
+
+# Local dev
+.DS_Store
+Thumbs.db
+
+# Node (for future React migration)
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+.vscode/
+.idea/
+*.swp
