@@ -522,3 +522,33 @@ Run for regression-confirmation per the brief's "if relevant." Unaffected — th
 
 ### Recommended next step
 William's A/B/C review of these five alongside the 32-image batch (both week-1 per MVP-30-DAY Rev2). Once reviewed, images can be generated for CP-201–205 using the included `image_prompt` fields via the existing visuals workflow.
+
+## Agent Report — 2026-06-12 — Pass 4: System-Driven Verification Architecture (assumption withdrawn)
+
+### Agent
+Claude Fable 5 (claude.ai). Task classification: B — Architecture/Strategy; special-rule domain (rule verification systems, hallucination prevention, long-term direction).
+
+### Branch
+`work/verification-architecture` (off `work/civpro-top-5-fill`; sandbox only; design pass — no implementation, no production contact)
+
+### Context
+William withdrew the assumption that he serves as primary legal verifier. New operating assumption: verification is system-driven; human attention reserved for exceptions, audits, calibration, policy.
+
+### Files changed
+- `VERIFICATION-ARCHITECTURE.md` — new, the proposal of record. S0 deterministic authority corpus (uses existing authority_sources schema) → S1 typed claim decomposition (BLACK_LETTER / APPLICATION / EXAM_CONVENTION / COMMON_LAW / PEDAGOGY) → S2 N-verifier entailment vs. provided source text (+ S2-CL convergence path for common law) → S3 role-separated, asymmetric, source-anchored adversarial challenge with planted-error calibration → S4 confidence composition with claim-type ceilings and initial thresholds → S5 routing into verified_auto / consensus_verified / exception / rejected → S6 redefined human layer (exception adjudication by recent bar passers; founder batch sign-off on statistical samples with sequential fail/halve rules; spot audits; policy) → S7 field verification (user challenge button as the unGoodhartable backstop).
+- `project-control/AGENT_REPORTS.md` — this report.
+
+### Position taken
+Replace the human-review-everything model. Key arguments: it was never a measured gold standard (single non-specialist approval is uncalibrated); the corpus's canonical half is unusually machine-checkable (entailment against fetched statutory text); humans remain where they're strongest (calibration auditing, dispute adjudication with sources in hand, pedagogy/UX, policy). Honest-numbers section: low single digits per thousand residual on canonical claims, 1–3/100 on common-law, a few/100 on application claims initially — measured, bounded, versioned, falling; the comparator (commercial errata, unmeasured single-human review) is worse on every one of those properties.
+
+### Top risks named
+Correlated model error (mitigated by canonical grounding + cross-family ensembles + planted errors + field disputes); legally-right-MBE-wrong (EXAM_CONVENTION claim type + released-question regression set + bar-passer adjudicators); verification theater (audit loop measures calibration; thresholds move with measured error); Goodharting (role separation, golden-set regression, field backstop); badge liability (counsel reviews claim language; batch sign-off keeps a human accountable for process).
+
+### Roadmap impact (pending acceptance)
+MVP-30-DAY week-1: replace per-rule A-review with full pipeline run on 45 CivPro rules + 25% founder sample + exception queue (~3 founder-hours vs ~10); pilot becomes dual (product + verification calibration); B-section pedagogy review stays human/William. MVP-60-DAY: bar-passer adjudicator recruited near-term. MVP-LONG-TERM Stage 1: "William's review is verification" withdrawn; master-list ceiling becomes demand-bound rather than founder-hour-bound; verification layer identified as the platform asset that eventually unfreezes Core Legal Rules.
+
+### Recommendation
+Replace the current review process per §7 of the doc: adopt; dual-belt the pilot batch for calibration; keep batch sign-off + exceptions + pedagogy human permanently; build S0–S5 as Sonnet-tier implementation (~3–5 days) in week 1–2.
+
+### Recommended next step
+William accepts/edits the proposal; on acceptance, (1) a Sonnet-tier implementation pass builds S0 (authority fetch script) and the S1–S5 orchestration against this spec, and (2) a focused roadmap-revision pass (pass-3 pattern) aligns the three MVP documents.
