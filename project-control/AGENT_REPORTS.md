@@ -432,3 +432,30 @@ Incorporate the accepted strategic-review conclusions into the planning document
 
 ### Recommended next step
 Run P1 (yield analysis) immediately — it is the prerequisite gate with the longest decision tail (fill-or-relabel) and a Sonnet-tier task that can start today.
+
+## Agent Report — 2026-06-12 — P1 Yield Analysis (CivPro 40 vs. NCBE Outline)
+
+### Agent
+Claude (claude.ai). Task classification: A — Mechanical Implementation per the Model Escalation Protocol. Sonnet 4.6, no escalation.
+
+### Branch
+`work/p1-civpro-yield-analysis` (off `work/mvp-pass-3-strategy-revision`; sandbox repo only; production untouched)
+
+### Task
+P1 prerequisite from MVP-30-DAY.md Rev 2: map the 40 live CivPro rules (CP-001–040, per content/civpro/civpro_index.md) against the NCBE Civil Procedure subject-matter outline (fetched from ncbex.org).
+
+### Files changed
+- `pipeline/CIVPRO_YIELD_ANALYSIS.md` — new. Full coverage matrix across all 7 NCBE categories / 26 sub-categories; 0 of 40 rules unmapped; 11 sub-categories at zero coverage, 5 of those in top-tier categories I/III/V.
+- `project-control/AGENT_REPORTS.md` — this report.
+
+### Findings (headline)
+- Strengths: I.A federal SMJ (8 rules), III.D joinder (10 rules — arguably over-weighted), III.B pleadings (4), V.A/B motions practice, VI.D preclusion, VII appellate review.
+- Top-5 ranked gaps for week-1 fill (per the 30-day plan's 5-rule cap): (1) service of process & notice [I.C], (2) preliminary injunctions/TROs [III.A], (3) Rule 11 sanctions [III.C], (4) forum non conveniens [I.D], (5) right to jury trial [IV.A — closes the only fully-empty top-level category].
+- Pull-forward sources identified in the master TSV / civpro_index for gaps 1–3; gap 4 is a small addition to existing venue rules; gap 5 is the one genuinely new rule.
+- Explicitly deferred (per the 5-rule cap and outline weighting): federal common law, discovery sanctions/privilege depth, default/dismissal, pretrial conference, jury selection/instructions, Rule 60 relief from judgment, jury-verdict types, judicial findings — flagged as a candidate "trial mechanics" sub-deck for later, not a CivPro patch.
+
+### Recommendation
+Deck is pilot-sufficient **conditional** on the top-5 fill. Fallback if fill is incomplete: relabel honestly ("Civil Procedure: Jurisdiction, Joinder & Motions Practice") with a visible scope note — both outcomes satisfy MVP-30-DAY's fill-or-relabel decision rule.
+
+### Recommended next step
+Run the top-5 rules through `pipeline/enrich.py` (draft) → `pipeline/validate.py` (gate) → William's revised A/B/C checklist, alongside the 32 missing-image batch already scheduled for week 1.
