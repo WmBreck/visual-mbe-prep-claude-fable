@@ -1,0 +1,7 @@
+authority_id,authority_name,authority_type,citation,source_url,authority_status,notes
+AUTH-1177D42637B4,NCBE MBE Subject Matter Outline,scope_authority,NCBE MBE Subject Matter Outline,https://www.ncbex.org/sites/default/files/2023-01/MBE_Subject_Matter_Outline.pdf,scope_only,"Scope authority only, not proof of generated black-letter rule text."
+AUTH-4CA22EAF262C,Federal Rules of Evidence,canonical_rule_text,FRE 104(b),,imported_pending_review,Imported from seed metadata; verify before final approval.
+AUTH-5835701173B6,Federal Rules of Evidence,canonical_rule_text,FRE 401,,imported_pending_review,Imported from seed metadata; verify before final approval.
+AUTH-94497057BD22,Federal Rules of Evidence,canonical_rule_text,FRE 105,,imported_pending_review,Imported from seed metadata; verify before final approval.
+AUTH-9E478154DC2F,Federal Rules of Evidence,canonical_rule_text,FRE 401,,imported_pending_review,Imported from seed metadata; verify before final approval.
+AUTH-CF7770B8E6C1,Federal Rules of Evidence,canonical_rule_text,FRE 403,,imported_pending_review,Imported from seed metadata; verify before final approval.

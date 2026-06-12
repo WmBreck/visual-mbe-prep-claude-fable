@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Core Legal Rules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f4ef;
+    --bg2: #ffffff;
+    --bg3: #f0ece4;
+    --accent: #2563c8;
+    --accent2: #1a4fa0;
+    --text: #1a1814;
+    --text2: #4a4538;
+    --text3: #7a7468;
+    --border: rgba(0,0,0,0.10);
+    --border2: rgba(0,0,0,0.16);
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+    --mono: 'DM Mono', monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .site-header {
+    border-bottom: 1px solid var(--border);
+    background: rgba(247,244,239,0.97);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 15px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .site-logo {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 600;
+  }
+
+  .site-logo span { color: var(--accent); }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text3);
+  }
+
+  .nav-links a:hover { color: var(--accent); }
+
+  main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 76px 32px 72px;
+  }
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text3);
+  }
+
+  .hero {
+    max-width: 880px;
+    padding-bottom: 58px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  h1 {
+    margin-top: 18px;
+    font-family: var(--serif);
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 600;
+    line-height: 1.02;
+    letter-spacing: 0;
+  }
+
+  .subtitle {
+    margin-top: 22px;
+    max-width: 760px;
+    color: var(--text2);
+    font-size: clamp(19px, 2.2vw, 24px);
+    line-height: 1.55;
+  }
+
+  .hero-copy {
+    margin-top: 26px;
+    max-width: 760px;
+    color: var(--text2);
+    font-size: 17px;
+  }
+
+  .cta-row {
+    margin-top: 34px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    border-radius: 6px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .primary-btn {
+    padding: 11px 19px;
+    background: var(--accent);
+    color: #fff;
+  }
+
+  .primary-btn:hover { background: var(--accent2); }
+
+  .secondary-btn {
+    padding: 10px 18px;
+    border: 1px solid var(--border2);
+    color: var(--text2);
+    background: transparent;
+  }
+
+  .secondary-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .section {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 46px;
+    padding: 48px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section h2 {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.22;
+  }
+
+  .section-body {
+    max-width: 780px;
+  }
+
+  .section-body > p {
+    color: var(--text2);
+    margin-bottom: 22px;
+  }
+
+  .subject-list,
+  .structure-list,
+  .plain-list {
+    list-style: none;
+  }
+
+  .subject-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-top: 1px solid var(--border);
+  }
+
+  .subject-list li {
+    padding: 14px 18px 14px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text2);
+  }
+
+  .subject-list strong {
+    display: block;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .structure-list {
+    border-top: 1px solid var(--border);
+  }
+
+  .structure-list li {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 22px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text2);
+  }
+
+  .structure-list strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .plain-list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .plain-list li {
+    padding-left: 18px;
+    position: relative;
+    color: var(--text2);
+  }
+
+  .plain-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.72em;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .reference-note {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: rgba(255,255,255,0.45);
+    padding: 20px;
+    color: var(--text2);
+  }
+
+  .reference-note strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  footer {
+    padding-top: 34px;
+    color: var(--text3);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+
+  footer a { color: var(--text2); }
+  footer a:hover { color: var(--accent); }
+
+  @media (max-width: 820px) {
+    .header-inner {
+      padding: 13px 18px;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .nav-links {
+      gap: 13px;
+      flex-wrap: wrap;
+    }
+
+    main {
+      padding: 50px 18px 54px;
+    }
+
+    .hero {
+      padding-bottom: 42px;
+    }
+
+    .section {
+      grid-template-columns: 1fr;
+      gap: 18px;
+      padding: 38px 0;
+    }
+
+    .subject-list {
+      grid-template-columns: 1fr;
+    }
+
+    .structure-list li {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-logo" href="/">Core <span>Legal</span> Rules</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/rules/">Rules</a>
+      <a href="#organization">Organization</a>
+      <a href="/visual-mbe-prep/">Visual MBE Prep</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">Foundational Legal Doctrine</div>
+    <h1>The rules. Stated plainly.</h1>
+    <p class="subtitle">
+      A free, structured review of foundational American legal doctrine &mdash; organized by subject and grounded in authority.
+    </p>
+    <p class="hero-copy">
+      Core Legal Rules organizes foundational legal principles in a navigable format designed for orientation, review, and doctrinal clarity. Coverage focuses on the core subjects commonly encountered in law school, bar preparation, and early legal practice. This site is intended as an educational reference resource, not legal advice or a substitute for primary authority.
+    </p>
+    <div class="cta-row">
+      <a class="primary-btn" href="/rules/">Browse the Rules</a>
+      <a class="secondary-btn" href="#organization">How Rules Are Organized</a>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="subjects-heading">
+    <h2 id="subjects-heading">Seven Subject Areas</h2>
+    <div class="section-body">
+      <p>
+        The public navigation begins with the core doctrinal subjects most commonly used for structured legal review.
+      </p>
+      <ul class="subject-list">
+        <li><strong>Civil Procedure</strong> Jurisdiction, pleadings, joinder, discovery, judgments, and appeals.</li>
+        <li><strong>Constitutional Law</strong> Structure, powers, individual rights, equal protection, and due process.</li>
+        <li><strong>Contracts</strong> Formation, performance, breach, remedies, and UCC Article 2 concepts.</li>
+        <li><strong>Criminal Law and Procedure</strong> Crimes, defenses, searches, seizures, confessions, and trial rights.</li>
+        <li><strong>Evidence</strong> Relevance, character evidence, impeachment, hearsay, privileges, and experts.</li>
+        <li><strong>Real Property</strong> Estates, future interests, conveyancing, mortgages, and landlord-tenant law.</li>
+        <li><strong>Torts</strong> Intentional torts, negligence, strict liability, products liability, and damages.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="organization" aria-labelledby="organization-heading">
+    <h2 id="organization-heading">How Rules Are Structured</h2>
+    <div class="section-body">
+      <p>
+        Rules are organized to make doctrine easier to locate, compare, and review. The structure favors clear relationships over isolated flashcard-style fragments.
+      </p>
+      <ul class="structure-list">
+        <li><strong>Subjects</strong><span>Broad doctrinal areas used as the first level of navigation.</span></li>
+        <li><strong>Topics</strong><span>Related rule families within a subject, such as jurisdiction, hearsay, negligence, or contract formation.</span></li>
+        <li><strong>Core rules</strong><span>Practical black-letter principles stated in concise, reviewable form.</span></li>
+        <li><strong>Related rules</strong><span>Elements, exceptions, limitations, burdens, traps, and clarifications linked to the parent doctrine.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="authority-heading">
+    <h2 id="authority-heading">On Authority and Accuracy</h2>
+    <div class="section-body">
+      <div class="reference-note">
+        <strong>Primary authority controls.</strong> Rule statements should be checked against statutes, rules, cases, regulations, and jurisdiction-specific materials where precision matters. The purpose of this site is orientation and review, not final legal analysis.
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="development-heading">
+    <h2 id="development-heading">In Development</h2>
+    <div class="section-body">
+      <p>
+        The public reference layer remains static for now while the rule database and review workflow continue to mature.
+      </p>
+      <ul class="plain-list">
+        <li>Visual memory aids</li>
+        <li>AI-assisted rule analysis</li>
+        <li>Guided issue spotting</li>
+        <li>Structured doctrine maps</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="not-heading">
+    <h2 id="not-heading">What This Site Is Not</h2>
+    <div class="section-body">
+      <ul class="plain-list">
+        <li>Not legal advice.</li>
+        <li>Not a legal encyclopedia.</li>
+        <li>Not a substitute for primary authority.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    Core Legal Rules. The preserved Visual MBE Prep page remains available at <a href="/visual-mbe-prep/">/visual-mbe-prep/</a>.
+  </footer>
+</main>
+</body>
+</html>

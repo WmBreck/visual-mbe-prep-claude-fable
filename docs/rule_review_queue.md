@@ -1,0 +1,432 @@
+# Rule Review Queue
+
+This queue is generated from import-preview flags. It is not a production import log.
+
+No structured quiz-answer rows were detected; quiz-answer issue review is currently a placeholder category until quiz content exists in the seed corpus.
+
+## Conflicting Rule
+
+- `K-001` (high) 3 rows share rule_id K-001. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/atomic_rules/contracts_atomic_rules.md`
+- `CP-001` (high) 6 rows share rule_id CP-001. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/civpro_atomic_rules.md, content/civpro/civpro_atomic_rules_backup.md, content/civpro/cp_001_complete_diversity_at_filing.md`
+- `CP-002` (high) 3 rows share rule_id CP-002. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_002_amount_in_controversy_exceeds_75_000.md`
+- `CP-003` (high) 3 rows share rule_id CP-003. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_003_minimal_diversity_trick_rule.md`
+- `CP-004` (high) 3 rows share rule_id CP-004. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_004_federal_question_must_appear_on_the_face_of_the_well_pleaded_complaint.md`
+- `CP-005` (high) 3 rows share rule_id CP-005. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_005_supplemental_jurisdiction_cnof_test.md`
+- `CP-006` (high) 3 rows share rule_id CP-006. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_006_plaintiff_side_limits_on_supplemental_jurisdiction.md`
+- `CP-007` (high) 3 rows share rule_id CP-007. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_007_removal_jurisdiction.md`
+- `CP-008` (high) 3 rows share rule_id CP-008. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_008_forum_defendant_rule.md`
+- `CP-009` (high) 3 rows share rule_id CP-009. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_009_personal_jurisdiction_minimum_contacts.md`
+- `CP-010` (high) 3 rows share rule_id CP-010. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_010_general_jurisdiction.md`
+- `CP-011` (high) 3 rows share rule_id CP-011. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_011_proper_venue.md`
+- `CP-012` (high) 3 rows share rule_id CP-012. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_012_transfer_of_venue.md`
+- `CP-013` (high) 3 rows share rule_id CP-013. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_013_erie_doctrine_substance_vs_procedure.md`
+- `CP-014` (high) 3 rows share rule_id CP-014. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_014_joinder_of_claims_rule_18.md`
+- `CP-015` (high) 3 rows share rule_id CP-015. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_015_compulsory_counterclaims_rule_13_a.md`
+- `CP-016` (high) 3 rows share rule_id CP-016. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_016_permissive_counterclaims_rule_13_b.md`
+- `CP-017` (high) 3 rows share rule_id CP-017. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_017_crossclaims_rule_13_g.md`
+- `CP-018` (high) 3 rows share rule_id CP-018. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_018_permissive_joinder_of_parties_rule_20.md`
+- `CP-019` (high) 3 rows share rule_id CP-019. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_019_required_joinder_of_parties_rule_19.md`
+- `CP-020` (high) 3 rows share rule_id CP-020. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_020_intervention_rule_24.md`
+- `CP-021` (high) 3 rows share rule_id CP-021. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_021_impleader_rule_14_third_party_practice.md`
+- `CP-023` (high) 3 rows share rule_id CP-023. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_023_class_action_categories_rule_23_b.md`
+- `CP-024` (high) 3 rows share rule_id CP-024. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_024_summary_judgment_standard_rule_56.md`
+- `CP-025` (high) 3 rows share rule_id CP-025. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_025_judgment_as_a_matter_of_law_jmol.md`
+- `CP-026` (high) 3 rows share rule_id CP-026. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_026_renewed_jmol_rjmol.md`
+- `CP-027` (high) 3 rows share rule_id CP-027. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_027_motion_for_a_new_trial.md`
+- `CP-028` (high) 3 rows share rule_id CP-028. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_028_claim_preclusion_res_judicata.md`
+- `CP-029` (high) 3 rows share rule_id CP-029. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_029_issue_preclusion_collateral_estoppel.md`
+- `CP-030` (high) 3 rows share rule_id CP-030. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_030_appeals_final_judgment_rule.md`
+- `CP-031` (high) 3 rows share rule_id CP-031. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_031_interlocutory_orders_appealable_as_of_right.md`
+- `CP-032` (high) 3 rows share rule_id CP-032. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_032_collateral_order_doctrine.md`
+- `CP-033` (high) 3 rows share rule_id CP-033. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_033_standards_of_review_on_appeal.md`
+- `CP-034` (high) 3 rows share rule_id CP-034. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_034_claim_pleading_standard_rule_8.md`
+- `CP-035` (high) 3 rows share rule_id CP-035. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_035_heightened_pleading_rule_9.md`
+- `CP-036` (high) 3 rows share rule_id CP-036. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_036_motions_to_dismiss_rule_12_b.md`
+- `CP-037` (high) 3 rows share rule_id CP-037. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_037_failure_to_state_a_claim_rule_12_b_6.md`
+- `CP-038` (high) 3 rows share rule_id CP-038. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_038_amending_pleadings_rule_15.md`
+- `CP-039` (high) 3 rows share rule_id CP-039. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_039_relation_back_doctrine.md`
+- `CP-040` (high) 3 rows share rule_id CP-040. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_040_discovery_scope_rule_26.md`
+- `CP-041` (high) 3 rows share rule_id CP-041. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_041_work_product_doctrine.md`
+- `CP-042` (high) 3 rows share rule_id CP-042. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_042_attorney_client_privilege_basics.md`
+- `CP-043` (high) 3 rows share rule_id CP-043. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_043_expert_witness_discovery.md`
+- `CP-044` (high) 3 rows share rule_id CP-044. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_044_sanctions_for_discovery_abuse_rule_37.md`
+- `CP-045` (high) 3 rows share rule_id CP-045. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_045_default_judgment_rule_55.md`
+- `CP-046` (high) 3 rows share rule_id CP-046. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_046_setting_aside_default_judgment_rule_55_c_rule_60_b.md`
+- `CP-047` (high) 3 rows share rule_id CP-047. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_047_voluntary_dismissal_rule_41_a.md`
+- `CP-048` (high) 3 rows share rule_id CP-048. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_048_involuntary_dismissal_rule_41_b.md`
+- `CP-049` (high) 3 rows share rule_id CP-049. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_049_intervention_of_right_vs_permissive_intervention.md`
+- `CP-050` (high) 3 rows share rule_id CP-050. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_050_interpleader_statutory_rule.md`
+- `CP-051` (high) 3 rows share rule_id CP-051. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_051_temporary_restraining_orders_tros.md`
+- `CP-052` (high) 3 rows share rule_id CP-052. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_052_preliminary_injunctions.md`
+- `CP-053` (high) 3 rows share rule_id CP-053. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_053_mandatory_vs_prohibitory_injunctions.md`
+- `CP-054` (high) 3 rows share rule_id CP-054. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_054_preliminary_injunction_bond_requirement.md`
+- `CP-055` (high) 3 rows share rule_id CP-055. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_055_consolidation_separate_trials_rule_42.md`
+- `CP-056` (high) 3 rows share rule_id CP-056. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_056_depositions_rules_30_31.md`
+- `CP-057` (high) 3 rows share rule_id CP-057. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_057_interrogatories_rule_33.md`
+- `CP-058` (high) 3 rows share rule_id CP-058. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_058_requests_for_production_rule_34.md`
+- `CP-059` (high) 3 rows share rule_id CP-059. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_059_requests_for_admission_rule_36.md`
+- `CP-060` (high) 3 rows share rule_id CP-060. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_060_physical_mental_examinations_rule_35.md`
+- `CP-061` (high) 3 rows share rule_id CP-061. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_061_subpoenas_rule_45.md`
+- `CP-062` (high) 3 rows share rule_id CP-062. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_062_protective_orders_rule_26_c.md`
+- `CP-063` (high) 3 rows share rule_id CP-063. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_063_duty_to_preserve_evidence.md`
+- `CP-064` (high) 3 rows share rule_id CP-064. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_064_spoliation_sanctions.md`
+- `CP-065` (high) 3 rows share rule_id CP-065. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_065_offer_of_judgment_rule_68.md`
+- `CP-066` (high) 3 rows share rule_id CP-066. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_066_jury_demand_rule_38.md`
+- `CP-067` (high) 3 rows share rule_id CP-067. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_067_right_to_jury_trial_seventh_amendment.md`
+- `CP-068` (high) 3 rows share rule_id CP-068. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_068_directed_verdict_historical_term.md`
+- `CP-069` (high) 3 rows share rule_id CP-069. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_069_harmless_error_rule.md`
+- `CP-070` (high) 3 rows share rule_id CP-070. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_070_remittitur.md`
+- `CP-071` (high) 3 rows share rule_id CP-071. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_071_additur_state_court_only.md`
+- `CP-072` (high) 3 rows share rule_id CP-072. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_072_judgment_interest.md`
+- `CP-073` (high) 3 rows share rule_id CP-073. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_073_magistrate_judges_28_u_s_c_636.md`
+- `CP-074` (high) 3 rows share rule_id CP-074. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_074_standards_for_injunction_appeals.md`
+- `CP-075` (high) 3 rows share rule_id CP-075. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_075_special_masters_rule_53.md`
+- `CP-076` (high) 3 rows share rule_id CP-076. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_076_enforcement_of_judgments.md`
+- `CP-077` (high) 3 rows share rule_id CP-077. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_077_declaratory_judgment_act.md`
+- `CP-078` (high) 3 rows share rule_id CP-078. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_078_injunction_enforcement_contempt.md`
+- `CP-079` (high) 3 rows share rule_id CP-079. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_079_federal_common_law_limited.md`
+- `CP-080` (high) 3 rows share rule_id CP-080. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_080_fraud_on_the_court.md`
+- `CP-081` (high) 3 rows share rule_id CP-081. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_081_choice_of_law_after_transfer_van_dusen_rule.md`
+- `CP-082` (high) 3 rows share rule_id CP-082. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_082_forum_non_conveniens.md`
+- `CP-083` (high) 3 rows share rule_id CP-083. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_083_multidistrict_litigation_mdl.md`
+- `CP-084` (high) 3 rows share rule_id CP-084. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_084_service_of_process_rule_4.md`
+- `CP-085` (high) 3 rows share rule_id CP-085. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_085_waiver_of_service.md`
+- `CP-086` (high) 3 rows share rule_id CP-086. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_086_time_computation_rules_rule_6.md`
+- `CP-087` (high) 3 rows share rule_id CP-087. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_087_consolidation_of_actions_rule_42.md`
+- `CP-088` (high) 3 rows share rule_id CP-088. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_088_appointment_of_counsel_civil_cases.md`
+- `CP-089` (high) 3 rows share rule_id CP-089. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_089_sanctions_under_court_s_inherent_authority.md`
+- `CP-090` (high) 3 rows share rule_id CP-090. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_090_rule_11_sanctions.md`
+- `CP-091` (high) 3 rows share rule_id CP-091. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_091_rule_11_safe_harbor_procedure.md`
+- `CP-092` (high) 3 rows share rule_id CP-092. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_092_rule_11_court_initiated_sanctions.md`
+- `CP-093` (high) 3 rows share rule_id CP-093. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_093_rule_37_sanctions_for_failure_to_disclose.md`
+- `CP-094` (high) 3 rows share rule_id CP-094. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_094_rule_56_d_need_for_discovery_before_summary_judgment.md`
+- `CP-095` (high) 3 rows share rule_id CP-095. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_095_offer_of_judgment_timing_rules_rule_68.md`
+- `CP-096` (high) 3 rows share rule_id CP-096. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_096_removal_timing_30_day_rule.md`
+- `CP-097` (high) 3 rows share rule_id CP-097. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_097_one_year_limit_on_diversity_removal.md`
+- `CP-098` (high) 3 rows share rule_id CP-098. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_098_fraudulent_joinder.md`
+- `CP-099` (high) 3 rows share rule_id CP-099. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_099_snap_removal.md`
+- `CP-100` (high) 3 rows share rule_id CP-100. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_100_federal_question_removal_limitation.md`
+
+## Doctrinal Uncertainty
+
+- `K-001` (low) Imported authority needs human verification. Source: `content/atomic_rules/contracts_atomic_rules.md`
+- `CP-001` (low) Imported authority needs human verification. Source: `content/atomic_rules/torts_atomic_rules.md`
+- `CP-U001` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_001_complete_diversity_at_filing.md`
+- `CP-U002` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_002_amount_in_controversy_threshold.md`
+- `CP-U003` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_003_federal_question_arising_under.md`
+- `CP-U004` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_004_supplemental_jurisdiction_same_case.md`
+- `CP-U005` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_005_supplemental_limits_in_diversity.md`
+- `CP-U006` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_006_basic_removal_from_state_court.md`
+- `CP-U007` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_007_home_state_defendant_rule.md`
+- `CP-U008` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_008_one_year_limit_on_diversity_removal.md`
+- `CP-U009` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_009_nonwaivable_subject_matter_jurisdiction.md`
+- `CP-U010` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_010_personal_jurisdiction_minimum_contacts.md`
+- `CP-U011` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_011_consent_and_waiver_of_pj.md`
+- `CP-U012` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_012_notice_and_service_due_process.md`
+- `CP-U013` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_013_service_of_process_rule_4.md`
+- `CP-U014` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_014_improper_service_and_pj.md`
+- `CP-U015` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_015_venue_proper_districts.md`
+- `CP-U016` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_016_venue_and_corporations.md`
+- `CP-U017` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_017_change_of_venue_convenience_transfer.md`
+- `CP-U018` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_018_forum_non_conveniens_dismissal.md`
+- `CP-U019` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_019_challenging_venue_timely_motion.md`
+- `CP-U020` (low) Imported authority needs human verification. Source: `content/civilprocedure/cp_020_pendent_party_and_claim_joinder_smj.md`
+- `CP-001` (low) Imported authority needs human verification. Source: `content/civpro/civpro_atomic_rules.md`
+- `CP-001` (low) Imported authority needs human verification. Source: `content/civpro/civpro_atomic_rules_backup.md`
+- `CP-001` (low) Imported authority needs human verification. Source: `content/civpro/cp_001_complete_diversity_at_filing.md`
+- `CP-002` (low) Imported authority needs human verification. Source: `content/civpro/cp_002_amount_in_controversy_exceeds_75_000.md`
+- `CP-003` (low) Imported authority needs human verification. Source: `content/civpro/cp_003_minimal_diversity_trick_rule.md`
+- `CP-004` (low) Imported authority needs human verification. Source: `content/civpro/cp_004_federal_question_must_appear_on_the_face_of_the_well_pleaded_complaint.md`
+- `CP-005` (low) Imported authority needs human verification. Source: `content/civpro/cp_005_supplemental_jurisdiction_cnof_test.md`
+- `CP-006` (low) Imported authority needs human verification. Source: `content/civpro/cp_006_plaintiff_side_limits_on_supplemental_jurisdiction.md`
+- `CP-007` (low) Imported authority needs human verification. Source: `content/civpro/cp_007_removal_jurisdiction.md`
+- `CP-008` (low) Imported authority needs human verification. Source: `content/civpro/cp_008_forum_defendant_rule.md`
+- `CP-009` (low) Imported authority needs human verification. Source: `content/civpro/cp_009_personal_jurisdiction_minimum_contacts.md`
+- `CP-010` (low) Imported authority needs human verification. Source: `content/civpro/cp_010_general_jurisdiction.md`
+- `CP-011` (low) Imported authority needs human verification. Source: `content/civpro/cp_011_proper_venue.md`
+- `CP-012` (low) Imported authority needs human verification. Source: `content/civpro/cp_012_transfer_of_venue.md`
+- `CP-013` (low) Imported authority needs human verification. Source: `content/civpro/cp_013_erie_doctrine_substance_vs_procedure.md`
+- `CP-014` (low) Imported authority needs human verification. Source: `content/civpro/cp_014_joinder_of_claims_rule_18.md`
+- `CP-015` (low) Imported authority needs human verification. Source: `content/civpro/cp_015_compulsory_counterclaims_rule_13_a.md`
+- `CP-016` (low) Imported authority needs human verification. Source: `content/civpro/cp_016_permissive_counterclaims_rule_13_b.md`
+- `CP-017` (low) Imported authority needs human verification. Source: `content/civpro/cp_017_crossclaims_rule_13_g.md`
+- `CP-018` (low) Imported authority needs human verification. Source: `content/civpro/cp_018_permissive_joinder_of_parties_rule_20.md`
+- `CP-019` (low) Imported authority needs human verification. Source: `content/civpro/cp_019_required_joinder_of_parties_rule_19.md`
+- `CP-020` (low) Imported authority needs human verification. Source: `content/civpro/cp_020_intervention_rule_24.md`
+- `CP-021` (low) Imported authority needs human verification. Source: `content/civpro/cp_021_impleader_rule_14_third_party_practice.md`
+- `CP-022` (low) Imported authority needs human verification. Source: `content/civpro/cp_022_class_certification_rule_23_a.md`
+- `CP-023` (low) Imported authority needs human verification. Source: `content/civpro/cp_023_class_action_categories_rule_23_b.md`
+- `CP-024` (low) Imported authority needs human verification. Source: `content/civpro/cp_024_summary_judgment_standard_rule_56.md`
+- `CP-025` (low) Imported authority needs human verification. Source: `content/civpro/cp_025_judgment_as_a_matter_of_law_jmol.md`
+- `CP-026` (low) Imported authority needs human verification. Source: `content/civpro/cp_026_renewed_jmol_rjmol.md`
+- `CP-027` (low) Imported authority needs human verification. Source: `content/civpro/cp_027_motion_for_a_new_trial.md`
+- `CP-028` (low) Imported authority needs human verification. Source: `content/civpro/cp_028_claim_preclusion_res_judicata.md`
+- `CP-029` (low) Imported authority needs human verification. Source: `content/civpro/cp_029_issue_preclusion_collateral_estoppel.md`
+- `CP-030` (low) Imported authority needs human verification. Source: `content/civpro/cp_030_appeals_final_judgment_rule.md`
+- `CP-031` (low) Imported authority needs human verification. Source: `content/civpro/cp_031_interlocutory_orders_appealable_as_of_right.md`
+- `CP-032` (low) Imported authority needs human verification. Source: `content/civpro/cp_032_collateral_order_doctrine.md`
+- `CP-033` (low) Imported authority needs human verification. Source: `content/civpro/cp_033_standards_of_review_on_appeal.md`
+- `CP-034` (low) Imported authority needs human verification. Source: `content/civpro/cp_034_claim_pleading_standard_rule_8.md`
+- `CP-035` (low) Imported authority needs human verification. Source: `content/civpro/cp_035_heightened_pleading_rule_9.md`
+- `CP-036` (low) Imported authority needs human verification. Source: `content/civpro/cp_036_motions_to_dismiss_rule_12_b.md`
+- `CP-037` (low) Imported authority needs human verification. Source: `content/civpro/cp_037_failure_to_state_a_claim_rule_12_b_6.md`
+- `CP-038` (low) Imported authority needs human verification. Source: `content/civpro/cp_038_amending_pleadings_rule_15.md`
+- `CP-039` (low) Imported authority needs human verification. Source: `content/civpro/cp_039_relation_back_doctrine.md`
+- `CP-040` (low) Imported authority needs human verification. Source: `content/civpro/cp_040_discovery_scope_rule_26.md`
+- `CP-041` (low) Imported authority needs human verification. Source: `content/civpro/cp_041_work_product_doctrine.md`
+- `CP-042` (low) Imported authority needs human verification. Source: `content/civpro/cp_042_attorney_client_privilege_basics.md`
+- `CP-043` (low) Imported authority needs human verification. Source: `content/civpro/cp_043_expert_witness_discovery.md`
+- `CP-044` (low) Imported authority needs human verification. Source: `content/civpro/cp_044_sanctions_for_discovery_abuse_rule_37.md`
+- `CP-045` (low) Imported authority needs human verification. Source: `content/civpro/cp_045_default_judgment_rule_55.md`
+- `CP-046` (low) Imported authority needs human verification. Source: `content/civpro/cp_046_setting_aside_default_judgment_rule_55_c_rule_60_b.md`
+- `CP-047` (low) Imported authority needs human verification. Source: `content/civpro/cp_047_voluntary_dismissal_rule_41_a.md`
+- `CP-048` (low) Imported authority needs human verification. Source: `content/civpro/cp_048_involuntary_dismissal_rule_41_b.md`
+- `CP-049` (low) Imported authority needs human verification. Source: `content/civpro/cp_049_intervention_of_right_vs_permissive_intervention.md`
+- `CP-050` (low) Imported authority needs human verification. Source: `content/civpro/cp_050_interpleader_statutory_rule.md`
+- `CP-051` (low) Imported authority needs human verification. Source: `content/civpro/cp_051_temporary_restraining_orders_tros.md`
+- `CP-052` (low) Imported authority needs human verification. Source: `content/civpro/cp_052_preliminary_injunctions.md`
+- `CP-053` (low) Imported authority needs human verification. Source: `content/civpro/cp_053_mandatory_vs_prohibitory_injunctions.md`
+- `CP-054` (low) Imported authority needs human verification. Source: `content/civpro/cp_054_preliminary_injunction_bond_requirement.md`
+- `CP-055` (low) Imported authority needs human verification. Source: `content/civpro/cp_055_consolidation_separate_trials_rule_42.md`
+- `CP-056` (low) Imported authority needs human verification. Source: `content/civpro/cp_056_depositions_rules_30_31.md`
+- `CP-057` (low) Imported authority needs human verification. Source: `content/civpro/cp_057_interrogatories_rule_33.md`
+- `CP-058` (low) Imported authority needs human verification. Source: `content/civpro/cp_058_requests_for_production_rule_34.md`
+- `CP-059` (low) Imported authority needs human verification. Source: `content/civpro/cp_059_requests_for_admission_rule_36.md`
+- `CP-060` (low) Imported authority needs human verification. Source: `content/civpro/cp_060_physical_mental_examinations_rule_35.md`
+- `CP-061` (low) Imported authority needs human verification. Source: `content/civpro/cp_061_subpoenas_rule_45.md`
+- `CP-062` (low) Imported authority needs human verification. Source: `content/civpro/cp_062_protective_orders_rule_26_c.md`
+- `CP-063` (low) Imported authority needs human verification. Source: `content/civpro/cp_063_duty_to_preserve_evidence.md`
+- `CP-064` (low) Imported authority needs human verification. Source: `content/civpro/cp_064_spoliation_sanctions.md`
+- `CP-065` (low) Imported authority needs human verification. Source: `content/civpro/cp_065_offer_of_judgment_rule_68.md`
+- `CP-066` (low) Imported authority needs human verification. Source: `content/civpro/cp_066_jury_demand_rule_38.md`
+- `CP-067` (low) Imported authority needs human verification. Source: `content/civpro/cp_067_right_to_jury_trial_seventh_amendment.md`
+- `CP-068` (low) Imported authority needs human verification. Source: `content/civpro/cp_068_directed_verdict_historical_term.md`
+- `CP-069` (low) Imported authority needs human verification. Source: `content/civpro/cp_069_harmless_error_rule.md`
+- `CP-070` (low) Imported authority needs human verification. Source: `content/civpro/cp_070_remittitur.md`
+- `CP-071` (low) Imported authority needs human verification. Source: `content/civpro/cp_071_additur_state_court_only.md`
+- `CP-072` (low) Imported authority needs human verification. Source: `content/civpro/cp_072_judgment_interest.md`
+- `CP-073` (low) Imported authority needs human verification. Source: `content/civpro/cp_073_magistrate_judges_28_u_s_c_636.md`
+- `CP-074` (low) Imported authority needs human verification. Source: `content/civpro/cp_074_standards_for_injunction_appeals.md`
+- `CP-075` (low) Imported authority needs human verification. Source: `content/civpro/cp_075_special_masters_rule_53.md`
+- `CP-076` (low) Imported authority needs human verification. Source: `content/civpro/cp_076_enforcement_of_judgments.md`
+
+## Duplicate Rule
+
+- `CP-116` (medium) 3 rows share rule_id CP-116. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/civpro/cp_116_aggregation_of_claims_for_amount_in_controversy.md`
+- `EV-001` (medium) 5 rows share rule_id EV-001. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-001A` (medium) 5 rows share rule_id EV-001A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-001B` (medium) 5 rows share rule_id EV-001B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-001C` (medium) 5 rows share rule_id EV-001C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-001D` (medium) 5 rows share rule_id EV-001D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-001E` (medium) 5 rows share rule_id EV-001E. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-001F` (medium) 5 rows share rule_id EV-001F. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-001G` (medium) 5 rows share rule_id EV-001G. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-002` (medium) 5 rows share rule_id EV-002. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-002A` (medium) 5 rows share rule_id EV-002A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-002B` (medium) 5 rows share rule_id EV-002B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-002C` (medium) 5 rows share rule_id EV-002C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-002D` (medium) 5 rows share rule_id EV-002D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-002E` (medium) 5 rows share rule_id EV-002E. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-002F` (medium) 5 rows share rule_id EV-002F. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-003` (medium) 5 rows share rule_id EV-003. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-003A` (medium) 5 rows share rule_id EV-003A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-003B` (medium) 5 rows share rule_id EV-003B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-003C` (medium) 5 rows share rule_id EV-003C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-003D` (medium) 5 rows share rule_id EV-003D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-003E` (medium) 5 rows share rule_id EV-003E. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-004` (medium) 5 rows share rule_id EV-004. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-004A` (medium) 5 rows share rule_id EV-004A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-004B` (medium) 5 rows share rule_id EV-004B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-004C` (medium) 5 rows share rule_id EV-004C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-004D` (medium) 5 rows share rule_id EV-004D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-004E` (medium) 5 rows share rule_id EV-004E. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-005` (medium) 5 rows share rule_id EV-005. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-005A` (medium) 5 rows share rule_id EV-005A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-005B` (medium) 5 rows share rule_id EV-005B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-005C` (medium) 5 rows share rule_id EV-005C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-005D` (medium) 5 rows share rule_id EV-005D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-006` (medium) 5 rows share rule_id EV-006. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-006A` (medium) 5 rows share rule_id EV-006A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-006B` (medium) 5 rows share rule_id EV-006B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-006C` (medium) 5 rows share rule_id EV-006C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-006D` (medium) 5 rows share rule_id EV-006D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-007` (medium) 5 rows share rule_id EV-007. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-007A` (medium) 5 rows share rule_id EV-007A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-007B` (medium) 5 rows share rule_id EV-007B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-007C` (medium) 5 rows share rule_id EV-007C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-007D` (medium) 5 rows share rule_id EV-007D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-008` (medium) 5 rows share rule_id EV-008. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-008A` (medium) 5 rows share rule_id EV-008A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-008B` (medium) 5 rows share rule_id EV-008B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-008C` (medium) 5 rows share rule_id EV-008C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-009` (medium) 5 rows share rule_id EV-009. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-009A` (medium) 5 rows share rule_id EV-009A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-009B` (medium) 5 rows share rule_id EV-009B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-009C` (medium) 5 rows share rule_id EV-009C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-010` (medium) 5 rows share rule_id EV-010. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-010A` (medium) 5 rows share rule_id EV-010A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-010B` (medium) 5 rows share rule_id EV-010B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-010C` (medium) 5 rows share rule_id EV-010C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-010D` (medium) 5 rows share rule_id EV-010D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-011` (medium) 5 rows share rule_id EV-011. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-011A` (medium) 5 rows share rule_id EV-011A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-011B` (medium) 5 rows share rule_id EV-011B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-011C` (medium) 5 rows share rule_id EV-011C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-011D` (medium) 5 rows share rule_id EV-011D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-011E` (medium) 5 rows share rule_id EV-011E. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-012` (medium) 5 rows share rule_id EV-012. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-012A` (medium) 5 rows share rule_id EV-012A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-012B` (medium) 5 rows share rule_id EV-012B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-012C` (medium) 5 rows share rule_id EV-012C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-012D` (medium) 5 rows share rule_id EV-012D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-012E` (medium) 5 rows share rule_id EV-012E. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-013` (medium) 5 rows share rule_id EV-013. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-013A` (medium) 5 rows share rule_id EV-013A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-013B` (medium) 5 rows share rule_id EV-013B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-013C` (medium) 5 rows share rule_id EV-013C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-014` (medium) 5 rows share rule_id EV-014. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-014A` (medium) 5 rows share rule_id EV-014A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-014B` (medium) 5 rows share rule_id EV-014B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-014C` (medium) 5 rows share rule_id EV-014C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-015` (medium) 5 rows share rule_id EV-015. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-015A` (medium) 5 rows share rule_id EV-015A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-015B` (medium) 5 rows share rule_id EV-015B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-015C` (medium) 5 rows share rule_id EV-015C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-016` (medium) 5 rows share rule_id EV-016. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-016A` (medium) 5 rows share rule_id EV-016A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-016A-1` (medium) 5 rows share rule_id EV-016A-1. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-016A-2` (medium) 5 rows share rule_id EV-016A-2. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-016A-3` (medium) 5 rows share rule_id EV-016A-3. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-016B` (medium) 5 rows share rule_id EV-016B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-016C` (medium) 5 rows share rule_id EV-016C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017` (medium) 5 rows share rule_id EV-017. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017A` (medium) 5 rows share rule_id EV-017A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017A-1` (medium) 5 rows share rule_id EV-017A-1. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017A-2` (medium) 5 rows share rule_id EV-017A-2. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017B` (medium) 5 rows share rule_id EV-017B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017C` (medium) 5 rows share rule_id EV-017C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017D` (medium) 5 rows share rule_id EV-017D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-017E` (medium) 5 rows share rule_id EV-017E. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-018` (medium) 5 rows share rule_id EV-018. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-018A` (medium) 5 rows share rule_id EV-018A. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-018B` (medium) 5 rows share rule_id EV-018B. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-018C` (medium) 5 rows share rule_id EV-018C. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+- `EV-018D` (medium) 5 rows share rule_id EV-018D. Source: `data/ncbe_rules_master_rule_list.tsv, data/ncbe_rules_master_rule_list_working.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, content/evidence/NCBE_Rules_Evidence_Updated_Full_A.tsv, data/evidence_enriched.tsv`
+
+## Generated Needs Human Approval
+
+- `RP-GAP-001` (high) Draft gap row generated for Real Property: Titles. Source: `generated_from_official_scope_outline`
+
+## Missing Authority
+
+- `K-001` (medium) Rule row lacks a primary citation. Source: `content/atomic_rules/contracts_atomic_rules.md`
+- `CP-001` (medium) Rule row lacks a primary citation. Source: `content/atomic_rules/torts_atomic_rules.md`
+- `CP-U001` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_001_complete_diversity_at_filing.md`
+- `CP-U002` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_002_amount_in_controversy_threshold.md`
+- `CP-U003` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_003_federal_question_arising_under.md`
+- `CP-U004` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_004_supplemental_jurisdiction_same_case.md`
+- `CP-U005` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_005_supplemental_limits_in_diversity.md`
+- `CP-U006` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_006_basic_removal_from_state_court.md`
+- `CP-U007` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_007_home_state_defendant_rule.md`
+- `CP-U008` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_008_one_year_limit_on_diversity_removal.md`
+- `CP-U009` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_009_nonwaivable_subject_matter_jurisdiction.md`
+- `CP-U010` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_010_personal_jurisdiction_minimum_contacts.md`
+- `CP-U011` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_011_consent_and_waiver_of_pj.md`
+- `CP-U012` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_012_notice_and_service_due_process.md`
+- `CP-U013` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_013_service_of_process_rule_4.md`
+- `CP-U014` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_014_improper_service_and_pj.md`
+- `CP-U015` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_015_venue_proper_districts.md`
+- `CP-U016` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_016_venue_and_corporations.md`
+- `CP-U017` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_017_change_of_venue_convenience_transfer.md`
+- `CP-U018` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_018_forum_non_conveniens_dismissal.md`
+- `CP-U019` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_019_challenging_venue_timely_motion.md`
+- `CP-U020` (medium) Rule row lacks a primary citation. Source: `content/civilprocedure/cp_020_pendent_party_and_claim_joinder_smj.md`
+- `CP-001` (medium) Rule row lacks a primary citation. Source: `content/civpro/civpro_atomic_rules.md`
+- `CP-001` (medium) Rule row lacks a primary citation. Source: `content/civpro/civpro_atomic_rules_backup.md`
+- `CP-001` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_001_complete_diversity_at_filing.md`
+- `CP-002` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_002_amount_in_controversy_exceeds_75_000.md`
+- `CP-003` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_003_minimal_diversity_trick_rule.md`
+- `CP-004` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_004_federal_question_must_appear_on_the_face_of_the_well_pleaded_complaint.md`
+- `CP-005` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_005_supplemental_jurisdiction_cnof_test.md`
+- `CP-006` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_006_plaintiff_side_limits_on_supplemental_jurisdiction.md`
+- `CP-007` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_007_removal_jurisdiction.md`
+- `CP-008` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_008_forum_defendant_rule.md`
+- `CP-009` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_009_personal_jurisdiction_minimum_contacts.md`
+- `CP-010` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_010_general_jurisdiction.md`
+- `CP-011` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_011_proper_venue.md`
+- `CP-012` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_012_transfer_of_venue.md`
+- `CP-013` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_013_erie_doctrine_substance_vs_procedure.md`
+- `CP-014` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_014_joinder_of_claims_rule_18.md`
+- `CP-015` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_015_compulsory_counterclaims_rule_13_a.md`
+- `CP-016` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_016_permissive_counterclaims_rule_13_b.md`
+- `CP-017` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_017_crossclaims_rule_13_g.md`
+- `CP-018` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_018_permissive_joinder_of_parties_rule_20.md`
+- `CP-019` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_019_required_joinder_of_parties_rule_19.md`
+- `CP-020` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_020_intervention_rule_24.md`
+- `CP-021` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_021_impleader_rule_14_third_party_practice.md`
+- `CP-022` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_022_class_certification_rule_23_a.md`
+- `CP-023` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_023_class_action_categories_rule_23_b.md`
+- `CP-024` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_024_summary_judgment_standard_rule_56.md`
+- `CP-025` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_025_judgment_as_a_matter_of_law_jmol.md`
+- `CP-026` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_026_renewed_jmol_rjmol.md`
+- `CP-027` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_027_motion_for_a_new_trial.md`
+- `CP-028` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_028_claim_preclusion_res_judicata.md`
+- `CP-029` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_029_issue_preclusion_collateral_estoppel.md`
+- `CP-030` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_030_appeals_final_judgment_rule.md`
+- `CP-031` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_031_interlocutory_orders_appealable_as_of_right.md`
+- `CP-032` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_032_collateral_order_doctrine.md`
+- `CP-033` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_033_standards_of_review_on_appeal.md`
+- `CP-034` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_034_claim_pleading_standard_rule_8.md`
+- `CP-035` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_035_heightened_pleading_rule_9.md`
+- `CP-036` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_036_motions_to_dismiss_rule_12_b.md`
+- `CP-037` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_037_failure_to_state_a_claim_rule_12_b_6.md`
+- `CP-038` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_038_amending_pleadings_rule_15.md`
+- `CP-039` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_039_relation_back_doctrine.md`
+- `CP-040` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_040_discovery_scope_rule_26.md`
+- `CP-041` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_041_work_product_doctrine.md`
+- `CP-042` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_042_attorney_client_privilege_basics.md`
+- `CP-043` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_043_expert_witness_discovery.md`
+- `CP-044` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_044_sanctions_for_discovery_abuse_rule_37.md`
+- `CP-045` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_045_default_judgment_rule_55.md`
+- `CP-046` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_046_setting_aside_default_judgment_rule_55_c_rule_60_b.md`
+- `CP-047` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_047_voluntary_dismissal_rule_41_a.md`
+- `CP-048` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_048_involuntary_dismissal_rule_41_b.md`
+- `CP-049` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_049_intervention_of_right_vs_permissive_intervention.md`
+- `CP-050` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_050_interpleader_statutory_rule.md`
+- `CP-051` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_051_temporary_restraining_orders_tros.md`
+- `CP-052` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_052_preliminary_injunctions.md`
+- `CP-053` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_053_mandatory_vs_prohibitory_injunctions.md`
+- `CP-054` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_054_preliminary_injunction_bond_requirement.md`
+- `CP-055` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_055_consolidation_separate_trials_rule_42.md`
+- `CP-056` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_056_depositions_rules_30_31.md`
+- `CP-057` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_057_interrogatories_rule_33.md`
+- `CP-058` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_058_requests_for_production_rule_34.md`
+- `CP-059` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_059_requests_for_admission_rule_36.md`
+- `CP-060` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_060_physical_mental_examinations_rule_35.md`
+- `CP-061` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_061_subpoenas_rule_45.md`
+- `CP-062` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_062_protective_orders_rule_26_c.md`
+- `CP-063` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_063_duty_to_preserve_evidence.md`
+- `CP-064` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_064_spoliation_sanctions.md`
+- `CP-065` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_065_offer_of_judgment_rule_68.md`
+- `CP-066` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_066_jury_demand_rule_38.md`
+- `CP-067` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_067_right_to_jury_trial_seventh_amendment.md`
+- `CP-068` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_068_directed_verdict_historical_term.md`
+- `CP-069` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_069_harmless_error_rule.md`
+- `CP-070` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_070_remittitur.md`
+- `CP-071` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_071_additur_state_court_only.md`
+- `CP-072` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_072_judgment_interest.md`
+- `CP-073` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_073_magistrate_judges_28_u_s_c_636.md`
+- `CP-074` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_074_standards_for_injunction_appeals.md`
+- `CP-075` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_075_special_masters_rule_53.md`
+- `CP-076` (medium) Rule row lacks a primary citation. Source: `content/civpro/cp_076_enforcement_of_judgments.md`
+
+## Missing Rule Text
+
+- `CP-116` (high) Rule row is missing rule_text. Source: `content/civpro/cp_116_aggregation_of_claims_for_amount_in_controversy.md`
+
+## Possible Outdated File
+
+- `file-level` (medium) Atomic-rule placeholder file contains no importable rule rows. Source: `content/atomic_rules/const_atomic_rules.md`
+- `file-level` (medium) Atomic-rule placeholder file contains no importable rule rows. Source: `content/atomic_rules/crim_atomic_rules.md`
+- `file-level` (medium) Atomic-rule placeholder file contains no importable rule rows. Source: `content/atomic_rules/evidence_atomic_rules.md`
+- `file-level` (medium) Atomic-rule placeholder file contains no importable rule rows. Source: `content/atomic_rules/property_atomic_rules.md`

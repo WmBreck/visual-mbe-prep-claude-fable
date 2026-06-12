@@ -1,0 +1,17 @@
+rule_id,authority_id,relationship_type,authority_status,notes
+EV-001,AUTH-9E478154DC2F,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-001A,AUTH-5835701173B6,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-001B,AUTH-5835701173B6,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-001C,AUTH-5835701173B6,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-001D,AUTH-5835701173B6,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-001E,AUTH-4CA22EAF262C,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-001F,AUTH-5835701173B6,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-001G,AUTH-5835701173B6,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-002,AUTH-CF7770B8E6C1,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-002A,AUTH-CF7770B8E6C1,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-002B,AUTH-CF7770B8E6C1,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-002C,AUTH-CF7770B8E6C1,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-002D,AUTH-CF7770B8E6C1,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-002E,AUTH-CF7770B8E6C1,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+EV-002F,AUTH-94497057BD22,primary,imported_pending_review,Preview link only; not inserted into Supabase.
+RP-GAP-001,AUTH-1177D42637B4,scope,scope_only,Generated row still requires canonical rule authority.
