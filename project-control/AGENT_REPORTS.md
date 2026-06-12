@@ -552,3 +552,23 @@ Replace the current review process per §7 of the doc: adopt; dual-belt the pilo
 
 ### Recommended next step
 William accepts/edits the proposal; on acceptance, (1) a Sonnet-tier implementation pass builds S0 (authority fetch script) and the S1–S5 orchestration against this spec, and (2) a focused roadmap-revision pass (pass-3 pattern) aligns the three MVP documents.
+
+## Agent Report — 2026-06-12 — Pass 5: Verification Implementation Plan
+
+### Agent
+Claude Fable 5 (claude.ai). Classification: B — Architecture/Strategy (build sequencing, deciding what not to build). Implementation itself is specced for Sonnet 4.6.
+
+### Branch
+`work/verification-implementation-plan` (off `work/verification-architecture`; sandbox only; planning pass — no implementation, no roadmap revisions, no production contact)
+
+### Files changed
+- `VERIFICATION_IMPLEMENTATION_PLAN.md` — new. Per-stage build spec for S0–S5 (objective, inputs, outputs, dependencies, complexity, operational cost, failure modes, testing, success measures), grounded in measured corpus shape (8 enriched rules average 11.6 claims/rule under deterministic decomposition; 45-rule set cites ~20 distinct authorities). Minimum Viable Verification System defined (S0-lazy + S1-deterministic + S2 two-verifier + S3-lite challenger + S5 decision table/batch report; ~3.5 Sonnet-days, ~$5–10/batch, zero new infrastructure). Candid simplification review: numeric S4 scoring, AI judge, cross-family ensembles, S2-CL convergence, exam-convention dataset, re-fetch scheduler, and full-breadth corpus all deferred with written triggers — ~40% of the architecture deliberately unbuilt, delivering est. 85–90% of the benefit for this corpus. 16-step ordered sequence classified Must Build Now (7) / Build Soon (4) / Defer (5).
+
+### Key design calls
+- S1 is deterministic in v1 (the enrichment schema already decomposes claims by field) — zero model cost, golden-set tested.
+- Planted-error fixtures are built BEFORE the verifier (step 3 precedes step 4) so S2/S3 are tested from first run; quote-span literal-match enforcement makes fabricated support mechanically detectable.
+- No AI judge in v1: first-batch objections are human-adjudicated, generating the judge's future calibration data.
+- The MVV's first real batch run IS the week-1 pilot deliverable replacing per-rule A-review (per VERIFICATION-ARCHITECTURE §5).
+
+### Recommended next step
+Hand steps 1–7 to Sonnet 4.6 as one continuous engagement against this spec. Acceptance gate for that engagement: planted-error metrics in band (S2 ≥9/10 catch, ≤1/10 false alarm; S3 ≥8/10 leak-catch, ≤2/10 false objections), golden decomposition matching, publish-guard unit tests green, and a first batch report William can process in ≤3 hours.
