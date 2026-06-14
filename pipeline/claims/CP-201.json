@@ -1,0 +1,185 @@
+{
+  "rule_id": "CP-201",
+  "subject": "Civil Procedure",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "CP-201::BL::001",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "A defendant must be served with a summons and complaint by a method reasonably calculated to give actual notice and an opportunity to be heard, and federal service is governed by FRCP 4.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "CP-201::BL::002",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "Identify the defendant type: individual, corporation, or entity served abroad",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "CP-201::BL::003",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "Check the method against FRCP 4(e) (individuals: personal delivery, leaving copies at usual abode with a person of suitable age and discretion who resides there, or delivery to an authorized agent) or 4(h) (corporations: an officer, managing/general agent, or agent authorized by appointment or law)",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "CP-201::BL::004",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "If the method doesn't fit those categories, check whether it satisfies the law of the state where the district court sits or where service was made (FRCP 4(e)(1))",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[2]"
+    },
+    {
+      "claim_id": "CP-201::BL::005",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "Separately confirm constitutional notice: was the method reasonably calculated, under the circumstances, to apprise the defendant and afford a chance to respond?",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[3]"
+    },
+    {
+      "claim_id": "CP-201::BL::006",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "If service was waived, confirm the waiver mechanics (60 days to answer, 90 if abroad) rather than treating waiver as a jurisdictional defect",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[4]"
+    },
+    {
+      "claim_id": "CP-201::BL::007",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "for individuals it must be left at the defendant's usual abode with someone who resides there and is of suitable age and discretion, not just any adult anywhere",
+      "context": "\"Leaving the summons with any adult at the defendant's house is good service\"",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "CP-201::BL::008",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "it depends on whether that person is an officer, managing/general agent, or an agent authorized by appointment or law to receive process — a receptionist with no such authority is improper, but the analysis turns on authority, not job title alone",
+      "context": "\"Service on a corporation's receptionist is automatically improper\"",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[1]"
+    },
+    {
+      "claim_id": "CP-201::BL::009",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "service can be constitutionally adequate (reasonably calculated to give notice) even if the defendant, through their own inattention, never reads it",
+      "context": "\"If the defendant never actually saw the papers, service is invalid\"",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[2]"
+    },
+    {
+      "claim_id": "CP-201::BL::010",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "vs. personal jurisdiction (minimum contacts, CP-009/CP-010): service is the MECHANISM for giving notice; PJ is the court's POWER over the defendant. A defendant can be properly served yet still lack minimum contacts with the forum.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "CP-201::BL::011",
+      "rule_id": "CP-201",
+      "type": "BLACK_LETTER",
+      "text": "vs. waiver of service: waiver is a cooperative shortcut (defendant gets extra time to answer in exchange for not requiring formal service) — it is not a concession that PJ or venue is proper, and PJ/venue defenses survive a waiver of service.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[1]"
+    },
+    {
+      "claim_id": "CP-201::AP::012",
+      "rule_id": "CP-201",
+      "type": "APPLICATION",
+      "text": "A process server hands the summons and complaint to the defendant's 16-year-old houseguest who is staying at the defendant's apartment for the week. Service on an individual under FRCP 4(e)(2)(B) requires leaving papers at the individual's dwelling with someone of suitable age and discretion who RESIDES there — a temporary houseguest does not reside there, so service is defective even though the defendant's address was correct.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 4"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "CP-201::PD::013",
+      "rule_id": "CP-201",
+      "type": "PEDAGOGY",
+      "text": "Right method, right person, real notice.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "CP-201::PD::014",
+      "rule_id": "CP-201",
+      "type": "PEDAGOGY",
+      "text": "A mail carrier trying to hand a thick envelope to a cardboard cutout standing in for the real resident at the door",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

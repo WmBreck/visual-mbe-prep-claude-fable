@@ -1,0 +1,172 @@
+{
+  "rule_id": "CP-097",
+  "subject": "Civil Procedure",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "CP-097::BL::001",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "A case may not be removed on the basis of diversity jurisdiction more than one year after commencement of the action, unless the plaintiff acted in bad faith to prevent removal.",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "CP-097::BL::002",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "Confirm the removal ground is diversity (the one-year cap does NOT apply to federal-question removal)",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "CP-097::BL::003",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "Count one year from commencement of the action in state court, not from when the case became removable",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "CP-097::BL::004",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "If past one year, ask whether the plaintiff acted in bad faith to defeat removal (e.g., kept a sham defendant in the case)",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[2]"
+    },
+    {
+      "claim_id": "CP-097::BL::005",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "Separately confirm the 30-day removal window from receipt of the paper showing removability",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[3]"
+    },
+    {
+      "claim_id": "CP-097::BL::006",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "the one-year cap runs from commencement of the action",
+      "context": "\"The clock runs from when the case first became removable\"",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "CP-097::BL::007",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "it applies only to diversity-based removal",
+      "context": "\"The one-year limit applies to all removals\"",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[1]"
+    },
+    {
+      "claim_id": "CP-097::BL::008",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "bad-faith conduct by the plaintiff lifts it",
+      "context": "\"The one-year cap is absolute\"",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[2]"
+    },
+    {
+      "claim_id": "CP-097::BL::009",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "vs. the 30-day removal window (CP-007): 30 days runs from the paper showing removability; one year runs from commencement — both must be satisfied for diversity removal",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "CP-097::BL::010",
+      "rule_id": "CP-097",
+      "type": "BLACK_LETTER",
+      "text": "vs. forum-defendant rule: a separate diversity-removal bar based on WHO the defendant is, not WHEN",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[1]"
+    },
+    {
+      "claim_id": "CP-097::AP::011",
+      "rule_id": "CP-097",
+      "type": "APPLICATION",
+      "text": "P (Texas) sues D1 (Texas) and D2 (Florida) in Texas state court. Fourteen months in, P drops D1. D2 removes within 30 days. Removal is untimely — more than one year from commencement — unless D2 shows P kept D1 in the case in bad faith to block removal.",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1446(c)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "CP-097::PD::012",
+      "rule_id": "CP-097",
+      "type": "PEDAGOGY",
+      "text": "Diversity removal expires at age one.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "CP-097::PD::013",
+      "rule_id": "CP-097",
+      "type": "PEDAGOGY",
+      "text": "A birthday cake with a single candle melting over a moving van stuck at a federal courthouse gate",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

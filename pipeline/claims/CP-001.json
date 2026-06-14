@@ -1,0 +1,172 @@
+{
+  "rule_id": "CP-001",
+  "subject": "Civil Procedure",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "CP-001::BL::001",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "Complete diversity requires that no plaintiff be a citizen of the same state as any defendant, and diversity is measured at the time the complaint is filed.",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "CP-001::BL::002",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "Determine each party's citizenship: individuals = domicile; corporations = state of incorporation AND principal place of business; LLCs/partnerships = citizenship of every member",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "CP-001::BL::003",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "Compare every plaintiff against every defendant for any shared state",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "CP-001::BL::004",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "Apply the test as of the filing date only — later changes are irrelevant",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[2]"
+    },
+    {
+      "claim_id": "CP-001::BL::005",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "Confirm the amount in controversy exceeds $75,000 (separate requirement, often paired)",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[3]"
+    },
+    {
+      "claim_id": "CP-001::BL::006",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "diversity is fixed at filing",
+      "context": "\"A defendant moved to the plaintiff's state after filing, destroying diversity\"",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "CP-001::BL::007",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "an LLC takes the citizenship of every member, and the NCBE hides one member in-state",
+      "context": "\"The LLC is a citizen of its state of organization\"",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[1]"
+    },
+    {
+      "claim_id": "CP-001::BL::008",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "citizenship means domicile (residence + intent to remain), not mere residence",
+      "context": "\"The party resides in State A, so they're a citizen of State A\"",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[2]"
+    },
+    {
+      "claim_id": "CP-001::BL::009",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "vs. minimal diversity (CP-003): interpleader and CAFA need only ONE diverse pair; § 1332(a) needs complete diversity",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "CP-001::BL::010",
+      "rule_id": "CP-001",
+      "type": "BLACK_LETTER",
+      "text": "vs. corporate citizenship (CP-115): corporations get exactly two citizenships; unincorporated entities get every member's",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[1]"
+    },
+    {
+      "claim_id": "CP-001::AP::011",
+      "rule_id": "CP-001",
+      "type": "APPLICATION",
+      "text": "Ana (domiciled in Ohio) sues Beta LLC in federal court for $200,000. Beta's three members live in Kentucky, Indiana — and one recently moved his home and family permanently to Ohio. No complete diversity: the Ohio member makes Beta an Ohio citizen, matching Ana.",
+      "context": "",
+      "citation_keys": [
+        "28 U.S.C. § 1332(a)"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "CP-001::PD::012",
+      "rule_id": "CP-001",
+      "type": "PEDAGOGY",
+      "text": "Freeze the frame at filing.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "CP-001::PD::013",
+      "rule_id": "CP-001",
+      "type": "PEDAGOGY",
+      "text": "Photographer shouting 'Freeze!' snapping the parties at the courthouse door, their state labels locked mid-air",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

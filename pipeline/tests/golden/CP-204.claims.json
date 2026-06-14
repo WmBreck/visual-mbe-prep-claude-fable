@@ -1,0 +1,161 @@
+{
+  "rule_id": "CP-204",
+  "subject": "Civil Procedure",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "CP-204::CL::001",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "A federal court may dismiss an action under the doctrine of forum non conveniens when an adequate alternative forum exists (typically a foreign court) and the balance of private and public interest factors strongly favors litigating there instead.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "CP-204::CL::002",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "Confirm an ADEQUATE ALTERNATIVE FORUM exists — usually a foreign court where the defendant is amenable to process and the claim can be heard (an alternative forum that cannot hear the case at all is not adequate)",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "CP-204::CL::003",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "Weigh PRIVATE interest factors: ease of access to evidence and witnesses, availability of compulsory process, cost of obtaining willing witnesses, and other practical trial concerns",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "CP-204::CL::004",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "Weigh PUBLIC interest factors: court congestion, local interest in the controversy, and avoiding unnecessary problems applying foreign law",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "analysis_steps[2]"
+    },
+    {
+      "claim_id": "CP-204::CL::005",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "Confirm the remedy is DISMISSAL (often with conditions, such as the defendant's consent to jurisdiction abroad and to toll the statute of limitations), not transfer",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "analysis_steps[3]"
+    },
+    {
+      "claim_id": "CP-204::CL::006",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "Distinguish from §1404(a) transfer, which only moves a case between U.S. federal districts and is unavailable when the more convenient forum is outside the federal system",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "analysis_steps[4]"
+    },
+    {
+      "claim_id": "CP-204::CL::007",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "\"The court should just transfer the case to the more convenient forum\" — wrong when the more convenient forum is a FOREIGN court: § 1404(a) transfer only works between U.S. federal districts; the tool for a foreign forum is forum non conveniens dismissal",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "CP-204::CL::008",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "while a plaintiff's choice gets deference (more so for a resident plaintiff), it can be overcome when the balance of private/public factors strongly favors the foreign forum, especially for a foreign plaintiff",
+      "context": "\"A plaintiff's chosen forum is presumptively respected regardless of connections\"",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "exam_traps[1]"
+    },
+    {
+      "claim_id": "CP-204::CL::009",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "courts often condition dismissal on the defendant's agreement to submit to jurisdiction abroad and waive statute-of-limitations defenses there",
+      "context": "\"Dismissal under FNC ends the matter with no further conditions\"",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "exam_traps[2]"
+    },
+    {
+      "claim_id": "CP-204::CL::010",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "vs. § 1404(a) transfer for convenience (CP-012/CP-024, in the 40-rule deck): transfer moves the case to another federal district WITHIN the U.S. court system; FNC dismisses the case so it can be refiled in a different country's courts entirely.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "CP-204::CL::011",
+      "rule_id": "CP-204",
+      "type": "COMMON_LAW",
+      "text": "vs. improper venue dismissal/transfer (CP-025): improper venue means the chosen district fails the venue statute's requirements; FNC assumes venue is technically proper but a foreign forum is so clearly superior that the case shouldn't proceed here at all.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "distinctions[1]"
+    },
+    {
+      "claim_id": "CP-204::AP::012",
+      "rule_id": "CP-204",
+      "type": "APPLICATION",
+      "text": "Two foreign nationals are injured in a plane crash in their home country, on a flight operated by a foreign airline, with all witnesses and wreckage located abroad. They sue the U.S.-based manufacturer in U.S. federal court. The manufacturer can move to dismiss on forum non conveniens grounds: an adequate forum exists abroad, virtually all evidence and witnesses are there, and the foreign plaintiffs' choice of a U.S. forum receives less deference than a U.S. resident's would.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "CP-204::PD::013",
+      "rule_id": "CP-204",
+      "type": "PEDAGOGY",
+      "text": "Wrong country, not wrong district — dismiss, don't transfer.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "CP-204::PD::014",
+      "rule_id": "CP-204",
+      "type": "PEDAGOGY",
+      "text": "A globe with a single pin stuck in a distant country while a small boat labeled with a luggage-tag style icon sails away from a nearby harbor toward that pin",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "common law",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

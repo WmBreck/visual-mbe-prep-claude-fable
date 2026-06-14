@@ -1,0 +1,185 @@
+{
+  "rule_id": "CP-205",
+  "subject": "Civil Procedure",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "CP-205::BL::001",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "The Seventh Amendment preserves the right to a jury trial in suits at common law where the amount in controversy exceeds twenty dollars, and a party who fails to serve and file a timely written jury demand waives that right.",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "CP-205::BL::002",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "Ask: is the remedy sought primarily LEGAL (damages) or EQUITABLE (injunction, declaratory relief, specific performance, accounting)? The Seventh Amendment attaches to legal claims, not equitable ones",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "CP-205::BL::003",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "For claims that didn't exist in 1791 (statutory causes of action), ask whether the claim and remedy are analogous to a historical action at law — if the remedy is damages-like, the jury right likely attaches even though the claim is modern",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "CP-205::BL::004",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "If legal and equitable claims/issues are combined in one case, identify which factual issues are common to both — those common issues are generally tried by the jury FIRST, preserving the jury's role",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[2]"
+    },
+    {
+      "claim_id": "CP-205::BL::005",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "Confirm a TIMELY WRITTEN DEMAND was served and filed — failure to demand within the time set by FRCP 38 results in WAIVER of the jury right, even if the underlying claim is legal",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[3]"
+    },
+    {
+      "claim_id": "CP-205::BL::006",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "Remember the Seventh Amendment has not been held to apply to the states via incorporation in the same way as most other Bill of Rights provisions — but federal courts apply it regardless of whether the underlying claim arises under state law (Erie does not displace the federal jury-trial right)",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[4]"
+    },
+    {
+      "claim_id": "CP-205::BL::007",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "\"This is an equitable claim, so no jury — case closed\" — wrong when legal and equitable claims are combined: the court must still empanel a jury for any LEGAL claims (or common factual issues), trying those issues before or alongside the equitable ones, not simply denying a jury altogether",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "CP-205::BL::008",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "courts ask whether the claim and remedy are ANALOGOUS to a historical legal action, not whether the exact cause of action existed",
+      "context": "\"No jury trial is available because this statutory claim didn't exist in 1791\"",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[1]"
+    },
+    {
+      "claim_id": "CP-205::BL::009",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "the right must be timely and properly DEMANDED in writing under FRCP 38, or it is waived regardless of the claim's legal nature",
+      "context": "\"The jury right is automatic once you sue for damages\"",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[2]"
+    },
+    {
+      "claim_id": "CP-205::BL::010",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "vs. JMOL (CP-025/026, in the 40-rule deck): JMOL is a MOTION made once a jury trial is already underway, testing whether the evidence permits a reasonable jury to find for a party; the Seventh Amendment question is the prior, threshold question of whether there's a RIGHT to have a jury decide the issue at all.",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "CP-205::BL::011",
+      "rule_id": "CP-205",
+      "type": "BLACK_LETTER",
+      "text": "vs. bench trial by stipulation: parties can waive a jury right by agreement even if it would otherwise attach — the right is the parties' to waive, not a structural requirement that survives regardless of their choices.",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[1]"
+    },
+    {
+      "claim_id": "CP-205::AP::012",
+      "rule_id": "CP-205",
+      "type": "APPLICATION",
+      "text": "A plaintiff sues for breach of contract (seeking $50,000 in damages) and, in the same complaint, seeks an injunction barring the defendant from competing. The damages claim is legal and triggers the Seventh Amendment right; the injunction claim is equitable. If the plaintiff fails to file a written jury demand within 14 days after the last pleading directed to the damages issue, the jury right on THAT claim is waived even though it was originally available — the court would then decide the damages claim itself, alongside the injunction request.",
+      "context": "",
+      "citation_keys": [
+        "U.S. Const. amend. VII"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "CP-205::PD::013",
+      "rule_id": "CP-205",
+      "type": "PEDAGOGY",
+      "text": "Damages need a demand, or the jury's gone.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "CP-205::PD::014",
+      "rule_id": "CP-205",
+      "type": "PEDAGOGY",
+      "text": "An old-fashioned ticket stub being torn in half by a clock hand sweeping past a deadline mark, with twelve empty chairs fading into the background",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

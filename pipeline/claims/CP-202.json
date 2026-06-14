@@ -1,0 +1,185 @@
+{
+  "rule_id": "CP-202",
+  "subject": "Civil Procedure",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "CP-202::BL::001",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "A preliminary injunction or temporary restraining order may issue under FRCP 65 only on a showing of likely success on the merits, likely irreparable harm absent relief, that the balance of equities favors the movant, and that an injunction serves the public interest.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "CP-202::BL::002",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "Identify whether the request is for a preliminary injunction (PI) or a temporary restraining order (TRO) — TROs are the emergency, often ex parte, short-duration version",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "CP-202::BL::003",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "For a TRO without notice: confirm specific facts show immediate and irreparable injury before the adverse party can be heard, AND the movant's attorney certifies efforts made to give notice (or why notice should be excused)",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "CP-202::BL::004",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "Apply the four-factor PI test: (1) likelihood of success on the merits, (2) likely irreparable harm without relief, (3) balance of hardships/equities, (4) public interest",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[2]"
+    },
+    {
+      "claim_id": "CP-202::BL::005",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "Check the bond requirement: the court must require the movant to give security for costs/damages if the injunction turns out to be wrongly issued (FRCP 65(c))",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[3]"
+    },
+    {
+      "claim_id": "CP-202::BL::006",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "Note duration limits for an ex parte TRO (generally no more than 14 days absent extension) and that it leads to a prompt hearing on a PI",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[4]"
+    },
+    {
+      "claim_id": "CP-202::BL::007",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "likelihood of success alone is not enough; immediate, irreparable harm before the other side can be heard is the defining feature of a TRO",
+      "context": "\"A TRO can be granted just because the movant is likely to win\"",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "CP-202::BL::008",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "\"Money damages can never be 'irreparable harm'\" — generally true but tested as an absolute by the exam when the real issue is whether an ADEQUATE remedy at law exists; the trap is failing to ask whether damages would actually be collectible/calculable",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[1]"
+    },
+    {
+      "claim_id": "CP-202::BL::009",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "FRCP 65(c) requires security as a precondition to issuing the injunction, regardless of how strong the merits look",
+      "context": "\"No bond is required if the movant is clearly right\"",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[2]"
+    },
+    {
+      "claim_id": "CP-202::BL::010",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "vs. summary judgment (CP-024, in the 40-rule deck): SJ resolves the case (or a claim) on the merits before trial when there's no genuine dispute of material fact; a PI/TRO is provisional relief that preserves the status quo WHILE the case is litigated — granting a PI is not a ruling on the merits.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "CP-202::BL::011",
+      "rule_id": "CP-202",
+      "type": "BLACK_LETTER",
+      "text": "vs. permanent injunction: a permanent injunction is final relief granted after a decision on the merits; PI/TRO are temporary measures pending that decision.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[1]"
+    },
+    {
+      "claim_id": "CP-202::AP::012",
+      "rule_id": "CP-202",
+      "type": "APPLICATION",
+      "text": "A former employee is about to email a competitor a confidential client list. The employer sues and, the same day, asks the court — without notifying the employee — to immediately bar the email. A TRO can issue ex parte because the harm (irreversible disclosure) would occur before the employee could be heard; the court must still require the employer to post a bond, and the TRO will be followed promptly by a hearing on a preliminary injunction.",
+      "context": "",
+      "citation_keys": [
+        "FRCP 65"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "CP-202::PD::013",
+      "rule_id": "CP-202",
+      "type": "PEDAGOGY",
+      "text": "Four factors, one bond, hold the line.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "CP-202::PD::014",
+      "rule_id": "CP-202",
+      "type": "PEDAGOGY",
+      "text": "A hand slamming a glass dome over a small flame the instant before it spreads, with a tiny ticket stub reading a countdown tucked underneath the dome",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

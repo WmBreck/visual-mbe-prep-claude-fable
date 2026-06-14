@@ -1,0 +1,172 @@
+{
+  "rule_id": "EV-002",
+  "subject": "Evidence",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "EV-002::BL::001",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "A court may exclude relevant evidence if its probative value is substantially outweighed by a danger of unfair prejudice, confusing the issues, misleading the jury, undue delay, wasting time, or needlessly presenting cumulative evidence.",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "EV-002::BL::002",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "Confirm the evidence is relevant under FRE 401 first",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "EV-002::BL::003",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "Identify the probative value for the purpose offered",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "EV-002::BL::004",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "Identify the specific 403 danger (unfair prejudice, confusion, delay, cumulativeness)",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[2]"
+    },
+    {
+      "claim_id": "EV-002::BL::005",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "Exclude only if the danger SUBSTANTIALLY outweighs probative value — a thumb on the scale toward admission",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "analysis_steps[3]"
+    },
+    {
+      "claim_id": "EV-002::BL::006",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "all good evidence prejudices someone; only UNFAIR prejudice that SUBSTANTIALLY outweighs probative value justifies exclusion",
+      "context": "\"The evidence is prejudicial, so it's excluded\"",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "EV-002::BL::007",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "403 is discretionary ('may exclude')",
+      "context": "\"403 requires exclusion\"",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[1]"
+    },
+    {
+      "claim_id": "EV-002::BL::008",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "Skipping 403 when a specific rule (e.g., FRE 404) already resolves the question — the NCBE rewards the specific rule first",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "exam_traps[2]"
+    },
+    {
+      "claim_id": "EV-002::BL::009",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "vs. FRE 401 relevance (EV-001): 401 is a low bar IN; 403 is a high bar OUT",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "EV-002::BL::010",
+      "rule_id": "EV-002",
+      "type": "BLACK_LETTER",
+      "text": "vs. FRE 404 character bans: categorical rules, no balancing — reach for them before 403",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "distinctions[1]"
+    },
+    {
+      "claim_id": "EV-002::AP::011",
+      "rule_id": "EV-002",
+      "type": "APPLICATION",
+      "text": "In an arson murder trial, the prosecution offers photos of the burned room to prove origin of the fire. Defense objects as inflammatory. Admissible: the photos are probative of how the fire started, and their emotional impact does not substantially outweigh that value.",
+      "context": "",
+      "citation_keys": [
+        "FRE 403"
+      ],
+      "authority_label": "",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "EV-002::PD::012",
+      "rule_id": "EV-002",
+      "type": "PEDAGOGY",
+      "text": "Tilted scale: admission wins ties.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "EV-002::PD::013",
+      "rule_id": "EV-002",
+      "type": "PEDAGOGY",
+      "text": "An old balance scale welded slightly tilted toward an 'admit' pan, a judge resting a thumb on that side",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

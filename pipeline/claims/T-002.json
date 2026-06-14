@@ -1,0 +1,95 @@
+{
+  "rule_id": "T-002",
+  "subject": "Torts",
+  "source_commit": null,
+  "claims": [
+    {
+      "claim_id": "T-002::CL::001",
+      "rule_id": "T-002",
+      "type": "COMMON_LAW",
+      "text": "Battery requires intent, harmful or offensive contact, and that contact be with plaintiff's person.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": true,
+      "source_field": "rule_text"
+    },
+    {
+      "claim_id": "T-002::CL::002",
+      "rule_id": "T-002",
+      "type": "COMMON_LAW",
+      "text": "[MOCK] step 1",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": true,
+      "source_field": "analysis_steps[0]"
+    },
+    {
+      "claim_id": "T-002::CL::003",
+      "rule_id": "T-002",
+      "type": "COMMON_LAW",
+      "text": "[MOCK] step 2",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": true,
+      "source_field": "analysis_steps[1]"
+    },
+    {
+      "claim_id": "T-002::CL::004",
+      "rule_id": "T-002",
+      "type": "COMMON_LAW",
+      "text": "[MOCK] common wrong belief about Battery: Elements",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": true,
+      "source_field": "exam_traps[0]"
+    },
+    {
+      "claim_id": "T-002::CL::005",
+      "rule_id": "T-002",
+      "type": "COMMON_LAW",
+      "text": "[MOCK] Battery: Elements vs. its neighbor rule",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": true,
+      "source_field": "distinctions[0]"
+    },
+    {
+      "claim_id": "T-002::AP::006",
+      "rule_id": "T-002",
+      "type": "APPLICATION",
+      "text": "[MOCK] two-sentence hypothetical.",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": true,
+      "source_field": "example"
+    },
+    {
+      "claim_id": "T-002::PD::007",
+      "rule_id": "T-002",
+      "type": "PEDAGOGY",
+      "text": "[MOCK] hook under twelve words",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": false,
+      "source_field": "memory_hook"
+    },
+    {
+      "claim_id": "T-002::PD::008",
+      "rule_id": "T-002",
+      "type": "PEDAGOGY",
+      "text": "[MOCK] one drawable scene encoding the rule",
+      "context": "",
+      "citation_keys": [],
+      "authority_label": "majority rule",
+      "blocking": false,
+      "source_field": "visual_hook"
+    }
+  ]
+}

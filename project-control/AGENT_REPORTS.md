@@ -1,5 +1,116 @@
 # Agent Reports
 
+## Agent Report — 2026-06-14 — S1 Deterministic Claim Decomposition
+
+### Agent
+Codex
+
+### Branch
+`work/s1-claim-decomposition`
+
+### Commit(s)
+Pending final commit for this report entry.
+
+### Pull Request
+None. The task expressly prohibited opening a PR to `main`.
+
+### Task Summary
+Build only S1 deterministic claim decomposition using the existing enriched-rule
+JSON structure, without inventing rule-schema fields, model/API/network calls,
+or changes to S0, production, site, deployment, schema, validator, enrichment,
+content, or tutor files.
+
+### Work Completed
+- Added `pipeline/decompose.py`, a stdlib-only deterministic `run` CLI.
+- Generated 11 claim-envelope files containing 133 typed claims.
+- Applied the common-law override to black-letter claims when an existing rule
+  has `authority_label` and no citations.
+- Preserved exact existing citation strings, field order, list order, and
+  exact trap-delimiter behavior.
+- Added full-corpus structural tests and byte-identical golden tests for
+  CP-001, CP-203, and CP-204.
+
+### Files Added
+- `pipeline/decompose.py`
+- `pipeline/claims/*.json` — 11 generated claim files.
+- `pipeline/tests/test_claim_decomposition.py`
+- `pipeline/tests/golden/CP-001.claims.json`
+- `pipeline/tests/golden/CP-203.claims.json`
+- `pipeline/tests/golden/CP-204.claims.json`
+
+### Project-Control Files Updated
+- `project-control/AGENT_REPORTS.md` — this report only, per the task's
+  add-only constraint.
+
+### Tests / Checks Performed
+
+`python3 -m pipeline.decompose run`:
+
+```text
+T-001: 8 claims (BL=0 AP=1 CL=5 PD=2)
+T-002: 8 claims (BL=0 AP=1 CL=5 PD=2)
+T-003: 8 claims (BL=0 AP=1 CL=5 PD=2)
+CP-201: 14 claims (BL=11 AP=1 CL=0 PD=2)
+CP-202: 14 claims (BL=11 AP=1 CL=0 PD=2)
+CP-203: 14 claims (BL=11 AP=1 CL=0 PD=2)
+CP-204: 14 claims (BL=0 AP=1 CL=11 PD=2)
+CP-205: 14 claims (BL=11 AP=1 CL=0 PD=2)
+CP-001: 13 claims (BL=10 AP=1 CL=0 PD=2)
+CP-097: 13 claims (BL=10 AP=1 CL=0 PD=2)
+EV-002: 13 claims (BL=10 AP=1 CL=0 PD=2)
+TOTAL: 11 rules, 133 claims
+```
+
+`python3 -m pipeline.tests.test_claim_decomposition`:
+
+```text
+[PASS] sanity band CP-001 — 13 claims
+[PASS] sanity band CP-097 — 13 claims
+[PASS] sanity band CP-201 — 14 claims
+[PASS] sanity band CP-202 — 14 claims
+[PASS] sanity band CP-203 — 14 claims
+[PASS] sanity band CP-204 — 14 claims
+[PASS] sanity band CP-205 — 14 claims
+[PASS] sanity band EV-002 — 13 claims
+[PASS] sanity band T-001 — 8 claims
+[PASS] sanity band T-002 — 8 claims
+[PASS] sanity band T-003 — 8 claims
+[PASS] all claims have required keys and value types
+[PASS] all claim_id abbreviations match type
+[PASS] all blocking flags match type
+[PASS] all common-law overrides applied
+[PASS] claim_id uniqueness
+[PASS] determinism CP-001 second run
+[PASS] golden CP-001
+[PASS] golden CP-203
+[PASS] golden CP-204
+
+20 assertions, 0 failures
+```
+
+Additional checks:
+- `python3 -m compileall -q pipeline/decompose.py pipeline/tests/test_claim_decomposition.py`
+- `git diff --check`
+
+### Known Risks / Regressions to Verify
+- Existing rule JSON contains traps that do not use the exact delimiter
+  ` — wrong: `. Per the compatibility-first specification, those traps are
+  emitted as whole-string claims with empty context rather than guessed splits.
+- Rule IDs with at least one unmatched trap: `T-001`, `T-002`, `T-003`,
+  `CP-202`, `CP-204`, `CP-205`, `EV-002`.
+- CP-204 `exam_traps[0]` uses ` — wrong when` rather than the exact delimiter;
+  its whole-string treatment is intentionally frozen in the golden file.
+- Pre-existing unstaged S0 `fetched_at`/manifest timestamp modifications under
+  `pipeline/authority/` were present before S1 work. They were preserved,
+  excluded from the S1 commit, and not modified as part of this task.
+
+### Questions / Blockers
+None.
+
+### Recommended Next Step
+Review the S1 claim outputs and exact-delimiter compatibility behavior before
+starting S2 as a separate task.
+
 ## Agent Report — 2026-06-12 — S0 Authority Corpus
 
 ### Agent
